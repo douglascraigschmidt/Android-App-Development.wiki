@@ -94,15 +94,7 @@
 
 2.  <a name="2"></a>**What is the schedule of the MOOCs?**
 
-    These MOOCs use a combination of live lectures and recorded lectures, which typically run for 4-6 weeks (the remaining week(s) are used for finishing up the assignments and peer evaluations).  To master the material and succeed with the programming assignments we recommend watching both the live lectures <em>and</em> the recorded lectures, unless the recorded lectures are marked as "Supplemental" (as discussed in [FAQ item #3](#3)).
-
-    You can view the live lectures in the following ways:
-
-    *   The live lectures constitute the bulk of the "official" content of the MOOC, though some live lectures for each week have been recorded live in previous offerings of the MOOC (also see [item #3](#3) in the FAQ for info on the so-called "supplemental lectures"). Interactive live lectures will normally be held on Monday mornings, typically starting at 11am eastern time via Google Hangout (the exact times will be posted to the Announcements page of the MOOC). The lectures will be recorded by Google Hangout automatically and the "raw" version of the lecture will be available on YouTube shortly after they complete.   
-
-    *   The raw version will be post-produced and made available as MP4 videos in the MOOC website a day or so after they are presented for students who aren't able to attend the interactive live lectures. These videos will be split into two sections: (1) Slide presentations and (2) Q&A discussions of the slide presentations. Subtitles will be added by Coursera at whatever pace they can manage once the lecture videos are posted on the website.
-
-    We will also hold weekly "Virtual Office Hours" (VOH), which will be held later in the week, typically starting at 11am eastern time via Google Hangout (the exact times will be posted to the Announcements page of the MOOC). In the VOH sessions we'll answer questions from students and lead impromptu discussions with students live via Google Hangout and YouTube. VOHs will continue until the end of the MOOC (i.e., even after the Live Lectures are done) so we can present our solutions to the assignments and students can ask questions.  See [FAQ item #13](#13) for more information on VOH.
+   These MOOCs run for 4 weeks.  We will hold weekly "Virtual Office Hours" (VOH), which will be held later in the week, typically starting at 11am eastern time via Google Hangout (the exact times will be posted to the Announcements page of the MOOC). In the VOH sessions we'll answer questions from students and lead impromptu discussions with students live via Google Hangout and YouTube. VOHs will continue until the end of the MOOC (i.e., even after the Live Lectures are done) so we can present our solutions to the assignments and students can ask questions.  See [FAQ item #13](#13) for more information on VOH.
 
      There will be periodic programming assignments that will have a deadline, which will be clearly marked on the MOOC websites and in the course calendar available by clicking on the calendar icon next to the "Upcoming Deadlines" label. This calendar is automatically updated as the material is released.  The programming assignments will be based on material covered in both the live and pre-recorded lectures (but not the Supplemental lectures discussed in [FAQ item #3](#3)).
 
@@ -110,7 +102,7 @@
 
 3.  <a name="3"></a>**What is the Format of the MOOCs?**
 
- 
+    These MOOCs use a combination of recorded lessons and live Virtual Office Hours (VOH).  To master the material and succeed with the programming assignments we recommend watching both the recorded lessons <em>and</em> the VOH sessions.
 
 4.  <a name="4"></a>**How do these MOOCs compare/contrast with courses at Vanderbilt?**
 
