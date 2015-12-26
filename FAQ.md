@@ -1,8 +1,8 @@
 ## Table of Contents
 
 1. [What are the course learning objectives?](#1)
-2. [What is the schedule and format for the MOOCs?](#2)
-3. [What are "Section 0" Lectures and "Supplemental" Lectures?](#3)
+2. [What is the schedule of the MOOCs?](#2)
+3. [What is the format of the MOOCs?](#3)
 4. [How do these MOOCs compare/contrast with courses at Vanderbilt?](#4)
 5. [What are your assumptions about--and expectations for--students taking this MOOC?](#5)
 6. [What is the most effective way to learn material covered in the course and to successfully complete the programming assignments?](#6)
@@ -73,12 +73,9 @@
 71. [What sorts of methods go into the Utils.java file and are they always used for each assignment?](#71)
 72. [Is it necessary to watch the lecture videos prior to doing the programming assignments?](#72)
 73. [Can example code be used for the programming assignments?](#73)
-74. [How Were Professor White's Videos Made and are there PDF Versions of His Material?](#74)
-75. [Can the Concepts Covered for Spring be Extended to Other Web Application Frameworks?](#75)
-76. [Can the software examples shown in this MOOC be used by students for other projects?](#76)
-77. [What will be the focus of the new POSA Content MOOC?](#77)
-78. [Why are all the fields in the example code and assignments prefixed with "m"?](#78)
-79. [When will the final grades and certificates be available after the MOOC ends?](#80)
+74. [Can the software examples shown in this MOOC be used by students for other projects?](#76)
+75. [Why are all the fields in the example code and assignments prefixed with "m"?](#78)
+76. [When will the final grades and certificates be available after the MOOC ends?](#80)
 
 
 ## FAQ
@@ -95,7 +92,7 @@
 
     *   Know where to find additional sources of information on how to program mobile applications and services on Android handheld systems.
 
-2.  <a name="2"></a>**What is the schedule and format for the MOOCs?**
+2.  <a name="2"></a>**What is the schedule of the MOOCs?**
 
     These MOOCs use a combination of live lectures and recorded lectures, which typically run for 4-6 weeks (the remaining week(s) are used for finishing up the assignments and peer evaluations).  To master the material and succeed with the programming assignments we recommend watching both the live lectures <em>and</em> the recorded lectures, unless the recorded lectures are marked as "Supplemental" (as discussed in [FAQ item #3](#3)).
 
@@ -111,9 +108,9 @@
 
      The programming assignments will be available on Wednesday for the first three weeks of the MOOC. Please see [FAQ item #34](#34) to learn how the programming assignments will be obtained, submitted, and assessed. Assignments will be due at least two weeks from when they are released. Likewise, there will be weekly quizzes, released by the middle of each week, though their due dates will all be the last day of class so you can take them as time permits. There won't be any "late dates" for quizzes since they are due the last day of class.
 
-3.  <a name="3"></a>**What are "Section 0" Lectures and "Supplemental" Lectures?**
+3.  <a name="3"></a>**What is the Format of the MOOCs?**
 
-    All the core material in these MOOCs (i.e., Sections 1, 2, and 3) will be presented as so-called Live Lectures, which will be available in the "Video Lectures" portion of the MOOC websites, as discussed in [FAQ item #2](#2). In addition, there are supplemental lectures for much (though not all) of the material, including pre-recorded videos from the 2014 POSA MOOC (which are available at the link provided in [FAQ item #27](#27)) and lectures of my Vanderbilt courses on Android (e.g.,[CS 282](http://www.dre.vanderbilt.edu/~schmidt/cs282/) and [CS 251](http://www.dre.vanderbilt.edu/~schmidt/cs251), as discussed in [FAQ item #12](#12)). The Live Lectures are the most up-to-date versions of the material and they tend to run longer than the pre-recorded versions since they go into more detail.  Feel free to watch the supplemental videos at a time and a pace that is most convenient for you if you find them helpful, but you're welcome to skip them altogether if they aren't helpful to you or if you prefer the form/content of the Live Lectures better.
+ 
 
 4.  <a name="4"></a>**How do these MOOCs compare/contrast with courses at Vanderbilt?**
 
@@ -510,57 +507,15 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
     Yes, it's fine to use any of the example code provided by the teaching staff in programming assignment solutions.
 
-74.  <a name="74"></a>**How Were Professor White's Videos Made and are there PDF Versions of His Material?**
-
-     A video showing how Professor White uses a lightboard to film his videos appears [here](https://www.youtube.com/watch?v=FYwXOLU4TKk&index=73&list=PLyUlngzGzkztgTizxM6_zqiw8sRj7vBm0).  However, there are no PDF versions of the material he presents - just the videos.
-
-75.  <a name="75"></a>**Can the Concepts Covered for Spring be Extended to Other Web Application Frameworks?**
-
-     The core concepts of many web frameworks are similar (e.g., Model, View, Controller). However, the implementation details are different. If you understand the underlying concepts, it should be *easier* to pick up a new web framework. Going from Java Spring to Ruby on Rails, however, may not be a small jump if you aren't already familiar with Ruby or some of the ideas behind Rails. Java web frameworks are probably closer to Spring than non-Java frameworks that don't use annotations.
-
-76.  <a name="76"></a>**Can the software examples shown in this MOOC be used by students for other projects?**
+74.  <a name="74"></a>**Can the software examples shown in this MOOC be used by students for other projects?**
 
       Yes, please see the <A HREF="http://www.dre.vanderbilt.edu/~schmidt/MOOC-license.html">MOOC open-source license</A> for details on how to use the software examples shown in this MOOC in other projects.
 
-77.  <a name="77"></a>**What will be the focus of the new POSA Content MOOC?**
-
-      The Fall 2015 offering of the MoCCA Specialization will include a new MOOC entitled "Programming Mobile Services for Android Handheld Systems: Content".  This MOOC is optional for the Fall 2015 MoCCA Specialization (but will be mandatory for the 2016 MoCCA Specialization) and will be inserted after the "Programming Mobile Services for Android Handheld Systems: Communication" MOOC and before the "Programming Cloud Services for Android Handheld Systems: Spring" MOOC.  Here's a rough outline of what will be covered in this MOOC (which is subject to change):
-
-    * Section 1: Introduction to Data Management on Android
-<UL>
-<LI>Part 1: Overview of Java and Android File I/O Classes
-<LI>Part 2: Overview of Relational Databases and SQL
-<LI>Part 3: Overview of SQLite
-<LI>Part 4: Programming with SQLite
-</UL>
-
-    * Section 2: Introduction to Content Management on Android
-<UL>
-<LI>Part 1: Overview of Android Content Providers
-<LI>Part 2: Overview of Android Content Resolvers
-<LI>Part 3: Developing Custom Content Providers
-<LI>Part 4: Concurrent and Asynchronous Access to Content Providers
-</UL>
-
-    * Section 3: Synchronizing Client and Server Data via Content Providers
-<UL>
-<LI>Part 1: Using Content Providers to Access RESTful Web Services
-<LI>Part 2: Synchronizing Android Clients and Web Services via SyncAdapters
-</UL>
-
-    * Section 4: Case Study Analyzes of Android Content Management
-<UL>
-<LI>Part 1: The ContactsProvider Case Study
-<LI>Part 2: The HobbitProvider Case Study
-<LI>Part 3: The WeatherService Case Study
-<LI>Part 4: The VideoUploadClient Case Study
-</UL>
-
-78.  <a name="78"></a>**Why are all the fields in the example code and assignments prefixed with 'm'?**
+75.  <a name="75"></a>**Why are all the fields in the example code and assignments prefixed with 'm'?**
 
       This naming convention is used throughout all the Android source code, which is available for browsing online [here](https://android.googlesource.com "Link: https://android.googlesource.com") or for downloading [here](http://source.android.com "Link: http://source.android.com"). 
 
-79.  <a name="79"></a>**When will the final grades and certificates be available after the MOOC ends?**
+76.  <a name="76"></a>**When will the final grades and certificates be available after the MOOC ends?**
 
        The final grades and certificates are typically available 2-3 weeks after the MOOC ends.  Coursera is responsible for releasing the certificates, not the MOOC teaching staff.
 
