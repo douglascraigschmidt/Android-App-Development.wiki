@@ -84,13 +84,11 @@
 
     Upon completing this course, students should be able to:
 
-    *   Recognize the inherent and accidental complexities involved with developing Android software.
+    *   Understand the key object oriented features needed to program Java for Android
 
-    *   Apply patterns and frameworks to develop reusable and resilient applications and services using the Java object-oriented programming language and Android middleware.
+    *   Know how to install Android Studio and apply it and other tools to develop & debug Android Apps.
 
-    *   Understand how pattern-oriented software architecture and framework techniques can and cannot help to alleviate the complexities of mobile device software.
-
-    *   Know where to find additional sources of information on how to program mobile applications and services on Android handheld systems.
+    *   Know where to find additional sources of information on how to program mobile apps on Android handheld systems.
 
 2.  <a name="2"></a>**What is the schedule of the MOOCs?**
 
