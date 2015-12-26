@@ -84,9 +84,9 @@
 
     Upon completing this course, students should be able to:
 
-    *   Recognize the inherent and accidental complexities involved with developing concurrent and networked software that communicates securely between processes and threads within mobile devices and from mobile devices to clouds.
+    *   Recognize the inherent and accidental complexities involved with developing Android software.
 
-    *   Apply patterns and frameworks to develop reusable and resilient concurrent applications and services using the Java object-oriented programming language and Android middleware.
+    *   Apply patterns and frameworks to develop reusable and resilient applications and services using the Java object-oriented programming language and Android middleware.
 
     *   Understand how pattern-oriented software architecture and framework techniques can and cannot help to alleviate the complexities of mobile device software.
 
@@ -106,20 +106,19 @@
 
 4.  <a name="4"></a>**How do these MOOCs compare/contrast with courses at Vanderbilt?**
 
-    The material in these MOOCs are based on junior and senior-level undergraduate courses taught at Vanderbilt, such as the [CS 282](http://www.dre.vanderbilt.edu/~schmidt/cs282/) and [CS 251](http://www.dre.vanderbilt.edu/~schmidt/cs251) courses, which focus on teaching mobile software development at both a conceptual level (e.g., an understanding of software patterns, object-oriented design, and frameworks) and a practical level (e.g., experience programming Android applications using Java,[Eclipse](http://www.eclipse.org), and [Git](http://www.gitlab.com)). Students in the Vanderbilt courses are expected to be (1) familiar with Java, Eclipse, and source code control systems and (2) capable of learning new material without significant hand-holding by the teaching staff.
-
-    There is significant synergy between lecture material in CS 282 and CS 251 and the material presented in these MOOCs (earlier versions these lectures are available on my YouTube playlists for [CS 282 in 2013](http://www.youtube.com/watch?v=lHbIwoevePE&list=PLZ9NgFYEMxp50tvT8806xllaCbd31DpDy),[CS 282 in 2014](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4KSJPUyaQCj7x--NQ6kvcX), and [CS 251 in 2015](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp7lylj-XC8h1kjatOjbh9ne)). Moreover, each time the material is presented it's improved and extended, so every offering is different. Moreover, portions of these MOOCs are presented live (see [FAQ item #2](#2) above), so students who join via Google Hangout can ask questions in real-time. Naturally, the quizzes, programming assignments, and degree of feedback for the Vanderbilt courses are somewhat different from the MOOCs since the Vanderbilt courses have many fewer students (instead of ~80,000 students), which enables significantly more personalized guidance and in-depth assessments from the teaching staff that can't be replicated in a MOOC (yet).
+    The material in these MOOCs are based on freshmen and sophomore-level undergraduate courses taught at Vanderbilt, such as the [CS 101]() and [CS 251](http://www.dre.vanderbilt.edu/~schmidt/cs251) courses, which focus on teaching mobile software development at both a conceptual level (e.g., an understanding of software patterns, object-oriented design, and frameworks) and a practical level (e.g., experience programming Android applications using Java,[Eclipse](http://www.eclipse.org), and [Git](http://www.gitlab.com)). Students in the Vanderbilt courses are expected to be capable with learning with Java, Android Studio, Eclipse, and source code control systems and capable of mastering new material without significant hand-holding by the teaching staff. Naturally, the quizzes, programming assignments, and degree of feedback for the Vanderbilt courses are somewhat different from the MOOCs since the Vanderbilt courses have many fewer students (instead of ~20,000 students), which enables significantly more personalized guidance and in-depth assessments from the teaching staff that can't be replicated in a MOOC (yet).
 
 5.  <a name="5"></a>**What are your assumptions about--and expectations for--students taking this MOOC?**
 
-    As mentioned in [FAQ item #4](#4), this MOOC is based on material we teach to senior-level undergraduate students at Vanderbilt. This MOOC is intended for self-motivated students who
+    As mentioned in [FAQ item #4](#4), this MOOC is based on material we teach to undergraduate students at Vanderbilt. This MOOC is intended for self-motivated students who
 
-    *   Know Java, Eclipse, and Git (or can learn them quickly on their own)
+    *   Have basic computer literacy skills, such as knowing how to send and receive emails, browse the web, participate 
+        in discussion forums, and upload and download files on websites
     *   Want to understand both the concepts and practice of developing mobile software applications and services
     *   Are curious about how the Android software stack itself is designed and implemented
     *   Are willing/able to carefully read/follow the instructions in the course assignments and announcements.
 
-    Students who are just interested in vocational training (e.g., having an instructor walk through application code projects step-by-step and line-by-line in the Android development environment) may not find this MOOC suitable for their needs since our goal is to help students learn techniques and methods for finding solutions, not simply spoon-feeding the solutions . Moreover, this MOOC covers certain topics (especially patterns and frameworks for concurrency, communication, and security) associated with engineering quality mobile software development that may not be of interest to students who just want training on the Android APIs, so for those students we recommend others sources, such as the [Android Application Development Tutorials](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGBsvRxJJOzG4r4k_zLKrnxl) on YouTube. Likewise, students who don't have time/interest in following the instructions/announcements carefully are welcome to take this MOOC, but they will need to adjust their expectations since the course is not designed for them, due to factors discussed in [FAQ item #39](#39).
+    Students who are just interested in vocational training (e.g., having an instructor walk through application code projects step-by-step and line-by-line in the Android development environment) may not find this MOOC suitable for their needs since our goal is to help students learn techniques and methods for finding solutions, not simply spoon-feeding the solutions . Moreover, this MOOC covers certain topics associated with engineering quality mobile software development that may not be of interest to students who just want training on the Android APIs, so for those students we recommend others sources, such as the [Android Application Development Tutorials](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGBsvRxJJOzG4r4k_zLKrnxl) on YouTube. Likewise, students who don't have time/interest in following the instructions/announcements carefully are welcome to take this MOOC, but they will need to adjust their expectations since the course is not designed for them, due to factors discussed in [FAQ item #39](#39).
 
 6.  <a name="6"></a>**What is the most effective way to learn material covered in the course and to successfully complete the programming assignments?**
 
@@ -510,4 +509,3 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 76.  <a name="76"></a>**When will the final grades and certificates be available after the MOOC ends?**
 
        The final grades and certificates are typically available 2-3 weeks after the MOOC ends.  Coursera is responsible for releasing the certificates, not the MOOC teaching staff.
-
