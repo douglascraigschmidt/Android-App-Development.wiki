@@ -118,7 +118,7 @@
 
     There will be weekly quizzes, all of which will be auto-graded. The due dates for these quizzes will be the last day of class so you can take them as time permits. There won't be any "late dates" for quizzes since they are due the last day of class.
 
-    There will also be multiple programming assignments in each of these MOOCs. These assignments may vary a bit from MOOC to MOOC to keep the material fresh and relevant. Each programming assignment will be peer graded two weeks after they are released, as described in [FAQ item #34](#34). The assignments will vary for each MOOC offering. All source code examples and skeletons for the programming assignments are available in this [GitHub repository](https://github.com/douglascraigschmidt/Android-App-Development).
+    There will also be multiple programming assignments in each of these MOOCs. Although these assignments may vary a bit from MOOC to MOOC to keep the material fresh and relevant, they will enable you to demonstrate mastery of each Java feature we cover. Each programming assignment will be peer graded two weeks after they are released, as described in [FAQ item #34](#34). The assignments will vary for each MOOC offering. All source code examples and skeletons for the programming assignments are available in this [GitHub repository](https://github.com/douglascraigschmidt/Android-App-Development).
 
 11.  <a name="11"></a>**How can learners understand and learn the material in the videos most effectively?**
 
