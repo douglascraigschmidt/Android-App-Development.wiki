@@ -62,7 +62,7 @@
 
     Upon completing this course, learners should be able to:
 
-    *   Understand the key object oriented features needed to program Java for Android
+    *   Understand the key object-oriented features needed to program Java for Android
 
     *   Know how to install Android Studio and apply it and other tools to develop & debug Android Apps.
 
