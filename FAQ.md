@@ -187,7 +187,7 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
     The following software is required for these MOOCs:
 
     *   Android version 5.1.x (e.g., API version 22), also known as "Lollipop"
-    *   Java 7
+    *   Java 7 and/or Java 8
     *   Android Studio version 1.5.x or later
 
     You're welcome to use whatever Android version works best for you during development, but make sure that your solution works with API version 5.x--and use version 5.x for peer evalution--so that everyone is using the same version to avoid inconsistencies during the assessments.  In addition, Coursera recommends using the Chrome and Firefox browsers to view the course material. There's also a [mobile app](https://learner.coursera.help/hc/en-us/articles/201522945-Recommended-Browsers-and-Devices) for Coursera MOOC, as well.
