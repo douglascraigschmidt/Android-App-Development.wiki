@@ -54,7 +54,7 @@
 52. [Is there a way to get the Android Virtual Device (AVD) emulator to run faster?](#52)
 53. [How long does it take for the post-processed videos, subtitles, and downloadable MP4 videos to appear for live Virtual Office Hours?](#53)
 54. [What is a "hook method"?](#54)
-
+55. [What is the meaning of the "Reference:" line in the auto-grader output?](#55)
 
 ## FAQ
 
@@ -336,3 +336,28 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 54.  <a name="54"></a>**What is a "hook method"?**
 
     A hook method is a specific point in a framework-based program where developers can customize generic framework components with callbacks that the framework invokes to run application-specific logic. Hook methods in Java-based frameworks (such as Android) are typically defined by extending a super class or implementing an interface & overriding a virtual (possibly abstract) method. The run() method in a Java Thread/Runnable is a good example of a hook method that is discussed in the Week 1 lectures.
+
+55.  <a name="55"></a>**What is the meaning of the "Reference:" line in the auto-grader output?**
+
+        ------------------------------Assignment Evaluation-----------------------------
+        
+        --------Your solution received points for the following grading rubrics:--------
+        
+        testResultRange
+        
+        Rubric Score: 50.0/50.0
+        
+        Goal: The goal of this evaluation is to test ResultRange
+        
+        Reference: This Test fails when: calculate returns a value outside the range.
+        
+        ----------Your solution missed points on the following grading rubrics:---------
+        
+        testCalculate
+        
+        Rubric Score: 0.0/50.0
+        
+        Goal: The goal of this evaluation is to test Calculate
+        
+        Reference: This Test fails when: calculate returns an incorrect value.
+
