@@ -258,7 +258,7 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
 38.  <a name="38"></a>**How many hours per week will be required for these MOOCs?**
 
-    There's no 100% accurate way to estimate how long any given learner will require to watch the videos and complete the quizzes and assignments each week since each person has different background, aptitude, motivation, learning style, etc. Be prepared to put in a significant amount of time if you want to get the most out of this MOOC.
+    We estimate that a typical learner will spend an average of 4-6 hours per week on these MOOCs. However, there's no 100% accurate way to estimate how long any given learner will require to watch the videos and complete the quizzes and assignments each week since each person has different background, aptitude, motivation, learning style, etc. Be prepared to put in a significant amount of time if you want to get the most out of these MOOCs.
 
 39.  <a name="39"></a>**What are some consequences of the "massiveness" of a MOOC?**
 
