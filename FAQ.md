@@ -340,7 +340,7 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
 55.  <a name="55"></a>**What is the meaning of the "Reference:" line in the auto-grader output?**
 
-The output from the auto-grader always contains a lines that mention "Reference:", like this:
+   The output from the auto-grader always contains a lines that mention "Reference:", as shown below. If your Rubric Score is perfect (e.g., 50.0/50.0) then you can ignore the "Reference:" line. However, if your Rubric Score is *not* perfect (e.g., 0.0/50.0) then the "Reference" line indicates what the problem might be, which can use to address the problem with your solution.
 
         ------------------------------Assignment Evaluation-----------------------------
         
@@ -363,8 +363,6 @@ The output from the auto-grader always contains a lines that mention "Reference:
         Goal: The goal of this evaluation is to test Calculate
         
         Reference: This Test fails when: calculate returns an incorrect value.
-
-      If your Rubric Score is perfect (e.g., 50.0/50.0) then you can ignore the "Reference:" line. However, if your Rubric Score is *not* perfect (e.g., 0.0/50.0) then the "Reference" line indicates what the problem might be, which can use to address the problem with your solution.
 
 56.  <a name="56"></a>**Where can we learn more about the "Mobile Cloud Computing with Android" Specialization?**
 
