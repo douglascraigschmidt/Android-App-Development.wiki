@@ -364,7 +364,7 @@ The output from the auto-grader always contains a lines that mention "Reference:
         
         Reference: This Test fails when: calculate returns an incorrect value.
 
-If your Rubric Score is perfect (e.g., 50.0/50.0) then you can ignore the "Reference:" line. However, if your Rubric Score is *not* perfect (e.g., 0.0/50.0) then the "Reference" line indicates what the problem might be, which can use to address the problem with your solution.
+      If your Rubric Score is perfect (e.g., 50.0/50.0) then you can ignore the "Reference:" line. However, if your Rubric Score is *not* perfect (e.g., 0.0/50.0) then the "Reference" line indicates what the problem might be, which can use to address the problem with your solution.
 
 56.  <a name="56"></a>**Where can we learn more about the "Mobile Cloud Computing with Android" Specialization?**
 
