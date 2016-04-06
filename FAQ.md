@@ -55,6 +55,7 @@
 53. [How long does it take for the post-processed videos, subtitles, and downloadable MP4 videos to appear for live Virtual Office Hours?](#53)
 54. [What is a "hook method"?](#54)
 55. [What is the meaning of the "Reference:" line in the auto-grader output?](#55)
+56. [Where can we learn more about the "Mobile Cloud Computing with Android" Specialization?](#56)
 
 ## FAQ
 
@@ -364,3 +365,7 @@ The output from the auto-grader always contains a lines that mention "Reference:
         Reference: This Test fails when: calculate returns an incorrect value.
 
 If your Rubric Score is perfect (e.g., 50.0/50.0) then you can ignore the "Reference:" line. However, if your Rubric Score is *not* perfect (e.g., 0.0/50.0) then the "Reference" line indicates what the problem might be, which can use to address the problem with your solution.
+
+56.  <a name="56"></a>**Where can we learn more about the "Mobile Cloud Computing with Android" Specialization?**
+
+      There's an overview of the Mobile Cloud Computing with Android (MoCCA) Specialization [here](https://www.coursera.org/specializations/mobilecloudcomputing2/certificate).  The MoCCA Specialization will start running again as soon as all the MOOCs in the Android App Development Specialization have launched.
