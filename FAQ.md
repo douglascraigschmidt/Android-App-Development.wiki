@@ -234,7 +234,7 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
 32.  <a name="32"></a>**Will there be much flexibility in the schedule of deadlines for programming assignments in these MOOCs?**
 
-    There will be **no** flexibility in the schedule or partial credit for the programming assignments since this causes chaos with the peer grading system and greatly increases the load on the teaching staff, which is very small and has no spare time to keep track of flexible deadlines. However, learners who unable to do the assignments in the allotted time frame should consider "auditing" the MOOCs for this offering and then take it again when it's offered again in the future. Please see [FAQ item #29](#29) for more information on when these MOOCs may be offered again.
+   There is no flexibility in scheduling the deadlines in these MOOCs. However, there is no late penalty for submitting after an assignment's due date - you just need to pass before the session ends. Keep in mind that some Peer Review assignments may have a deadline restricting submission after 7 days past the due date. If you are not able to complete the course in this session a new session should start every few weeks. Your progress from this session will carry over to any future sessions.
 
 33.  <a name="33"></a>**How closely aligned will the programming assignments be between MOOCs in the MoCCA Specialization?**
 
@@ -372,3 +372,4 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 57. <a name="57"></a>**What should I do if the overview lessons on Java in Module 1 are too conceptual to understand?**
 
       The goal of the overview lessons on object-oriented programming and Java features in Module 1 are intended to give a "big picture" view of these topics. Don't worry if you don't fully understand all these topics after watching the overview lessons since Modules 3-7 examine each concept and feature in greater depth, analyze detailed code walkthroughs, and reinforce the lessons with assignments that enhance your knowledge of programming Java for Android.  You therefore may want to race through these intro videos now and then return later after you've finished the rest of the MOOC to rewatch them.
+
