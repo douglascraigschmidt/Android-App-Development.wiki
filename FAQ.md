@@ -57,6 +57,7 @@
 55. [What is the meaning of the "Reference:" line in the auto-grader output?](#55)
 56. [Where can we learn more about the "Mobile Cloud Computing with Android" Specialization?](#56)
 57. [What should I do if the overview lessons on Java in Module 1 are too conceptual to understand?](#57)
+58. [What field should I use to print a string to the user in skeleton code?](#58)
 
 ## FAQ
 
@@ -372,4 +373,10 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 57. <a name="57"></a>**What should I do if the overview lessons on Java in Module 1 are too conceptual to understand?**
 
       The goal of the overview lessons on object-oriented programming and Java features in Module 1 are intended to give a "big picture" view of these topics. Don't worry if you don't fully understand all these topics after watching the overview lessons since Modules 3-7 examine each concept and feature in greater depth, analyze detailed code walkthroughs, and reinforce the lessons with assignments that enhance your knowledge of programming Java for Android.  You therefore may want to race through these intro videos now and then return later after you've finished the rest of the MOOC to rewatch them.
+
+58. <a name="58"></a>**What field should I use to print a string to the user in skeleton code?**
+
+      Please use the mOut field defined in the skeleton code to print a string to the user, which plays the role of the System.out field in conventional Java code, e.g.,
+
+        mOut.print("Hello");
 
