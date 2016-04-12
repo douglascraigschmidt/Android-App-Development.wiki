@@ -58,6 +58,7 @@
 56. [Where can we learn more about the "Mobile Cloud Computing with Android" Specialization?](#56)
 57. [What should I do if the overview lessons on Java in Module 1 are too conceptual to understand?](#57)
 58. [What field should I use to print a string to the user in skeleton code?](#58)
+59. [Why are my submissions to the auto-grader failing?](#59)
 
 ## FAQ
 
@@ -380,3 +381,6 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
         mOut.print("Hello");
 
+59. <a name="59"></a>**Why are my submissions to the auto-grader failing?**
+
+       When the auto-grader runs on the Coursera platform it does not suppress any logging messages you may put into your code. If you have lots of logging messages, therefore, the unit tests will timeout and you'll get a 'Grading failed' message.  The easiest way of avoiding this message is to comment out your logging messages before submitting your solutions.
