@@ -59,6 +59,7 @@
 57. [What should I do if the overview lessons on Java in Module 1 are too conceptual to understand?](#57)
 58. [What field should I use to print a string to the user in skeleton code?](#58)
 59. [Why are my submissions to the auto-grader failing?](#59)
+60. [What needs to be done to pass the MOOCs?](#60)
 
 ## FAQ
 
@@ -384,3 +385,7 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 59. <a name="59"></a>**Why are my submissions to the auto-grader failing?**
 
        When the auto-grader runs on the Coursera platform it does not suppress any logging messages you may put into your code. If you have lots of logging messages, therefore, the unit tests will timeout and you'll get a 'Grading failed' message.  The easiest way of avoiding this message is to comment out your logging messages before submitting your solutions.
+
+60. <a name="60"></a>**What needs to be done to pass these MOOCs?**
+
+        To pass a MOOC learners must complete every graded quiz, auto-graded assignment, and peer-graded assignment at or above the passing percentage, which is 80% of the total number of points per quiz or assignment.
