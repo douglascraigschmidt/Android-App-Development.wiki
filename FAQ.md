@@ -384,7 +384,7 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
 59. <a name="59"></a>**Why are my submissions to the auto-grader failing?**
 
-       When the auto-grader runs on the Coursera platform it does not suppress any logging messages you may put into your code. If you have lots of logging messages, therefore, the unit tests will timeout and you'll get a 'Grading failed' message.  The easiest way of avoiding this message is to comment out your logging messages before submitting your solutions.
+       When the auto-grader runs on the Coursera platform it will time out of your submission takes too long to complete.  One reason your submission may run too long is because you're using the wrong Java container or you have an infinite loop.  Another reason your submission may run to long is if you have lots of logging messages, in which case the unit tests will timeout and you'll get a 'Grading failed' message.  Therefore, make sure to think carefully about your implementation decisions and Tcomment out your logging messages before submitting your solutions.
 
 60. <a name="60"></a>**What needs to be done to pass these MOOCs?**
 
