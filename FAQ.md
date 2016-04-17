@@ -60,6 +60,7 @@
 58. [What field should I use to print a string to the user in skeleton code?](#58)
 59. [Why are my submissions to the auto-grader failing?](#59)
 60. [What needs to be done to pass the MOOCs?](#60)
+61. [Why am I getting weird errors from Android Studio?](#61)
 
 ## FAQ
 
@@ -402,3 +403,8 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 60. <a name="60"></a>**What needs to be done to pass these MOOCs?**
 
     To pass a MOOC learners must complete every graded quiz, auto-graded assignment, and peer-graded assignment at or above the passing percentage, which is 80% of the total number of points per quiz or assignment.  Please note that most of the peer-graded assignments are *optional* so they are just there to provide you with additional feedback and don't count towards your final grade.
+
+61. <a name="61"></a>**Why am I getting weird errors from Android Studio?**
+
+    If the files in the Android SDK, Android Studio, or your project are not being found, or you are getting weird errors saying that components or parts of Android Studio itself can't be found, you may be running into limitations with the Microsoft Windows filesystem, which has a hard limit of 240 characters that can make up the full string version of all parent directory names and file name itself. If any file attempts to go over this limit it will be skipped in the
+installation or copying process.  To fix this problem, therefore, we recommend you keep the Android Studio installation directory, the Android SDK installation directory, and the location of your projects as close as possible to the root of your C:/ drive. Switching your development platform to Linux or Mac OSX will also avoid this problem with Windows.
