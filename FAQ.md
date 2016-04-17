@@ -399,4 +399,4 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
 60. <a name="60"></a>**What needs to be done to pass these MOOCs?**
 
-        To pass a MOOC learners must complete every graded quiz, auto-graded assignment, and peer-graded assignment at or above the passing percentage, which is 80% of the total number of points per quiz or assignment.
+    To pass a MOOC learners must complete every graded quiz, auto-graded assignment, and peer-graded assignment at or above the passing percentage, which is 80% of the total number of points per quiz or assignment.
