@@ -384,7 +384,18 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
 59. <a name="59"></a>**Why are my submissions to the auto-grader failing?**
 
-       When the auto-grader runs on the Coursera platform it will time out of your submission takes too long to complete.  One reason your submission may run too long is because you're using the wrong Java container or you have an infinite loop.  Another reason your submission may run to long is if you have lots of logging messages, in which case the unit tests will timeout and you'll get a 'Grading failed' message.  Therefore, make sure to think carefully about your implementation decisions and Tcomment out your logging messages before submitting your solutions.
+       The auto-grader runs on servers hosted by the Coursera platform and sometimes you'll get a message from it saying that "Grading failed".  Here are some reasons why it fails:
+
+    *   Your submission takes too long to complete.  One reason your submission may run too long is because you're using 
+        the wrong Java container or you have an infinite loop.  Another reason your submission may run to long is if you 
+        have lots of logging messages, in which case the unit tests will timeout and you'll get a 'Grading failed' message.  
+        Therefore, make sure to think carefully about your implementation decisions and Tcomment out your logging messages 
+        before submitting your solutions.
+
+    *   There is a transient failure of the Coursera servers, which is indicated by the message "Please try again after 
+        some time while we look at resolving this issue!"  In this case, we recommend trying back at some point in the 
+        future (e.g., 30 minutes from the point where you get this error message).  If the problem persists, please contact 
+        Coursera's technical support for help.
 
 60. <a name="60"></a>**What needs to be done to pass these MOOCs?**
 
