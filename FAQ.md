@@ -61,6 +61,7 @@
 59. [Why are my submissions to the auto-grader failing?](#59)
 60. [What needs to be done to pass the MOOCs?](#60)
 61. [Why am I getting weird errors from Android Studio?](#61)
+62. [Can we access the quizzes and programming assignments if we're just auditing the MOOCs?](#62)
 
 ## FAQ
 
@@ -408,3 +409,7 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
     If the files in the Android SDK, Android Studio, or your project are not being found, or you are getting weird errors saying that components or parts of Android Studio itself can't be found, you may be running into limitations with the Microsoft Windows filesystem, which has a hard limit of 240 characters that can make up the full string version of all parent directory names and file name itself. If any file attempts to go over this limit it will be skipped in the
 installation or copying process.  To fix this problem, therefore, we recommend you keep the Android Studio installation directory, the Android SDK installation directory, and the location of your projects as close as possible to the root of your C:/ drive. Switching your development platform to Linux or Mac OSX will also avoid this problem with Windows.
+
+62. <a name="62"></a>**Can we access the quizzes and programming assignments if we're just auditing the MOOCs?**
+
+     You can't do the auto-graded quizzes if you're only auditing, but you should be able to download the skeletons and Android Studio project files for the programming assignments and run the JUnit tests locally.  You won't be able to use the auto-graders, however.
