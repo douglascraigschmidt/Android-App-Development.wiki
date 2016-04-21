@@ -62,6 +62,7 @@
 60. [What needs to be done to pass the MOOCs?](#60)
 61. [Why am I getting weird errors from Android Studio?](#61)
 62. [Can we access the quizzes and programming assignments if we're just auditing the MOOCs?](#62)
+63. [What are optional peer-graded assignments?](#63)
 
 ## FAQ
 
@@ -402,3 +403,7 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 62. <a name="62"></a>**Can we access the quizzes and programming assignments if we're just auditing the MOOCs?**
 
      You can't do the auto-graded quizzes if you're only auditing, but you should be able to download the skeletons and Android Studio project files for the programming assignments and run the JUnit tests locally.  You won't be able to use the auto-graders, however.
+
+63. <a name="63"></a>**What are optional peer-graded assignments?**
+
+     There are some peer-graded assignments that are intended to provide learners with additional feedback on software design and programming issues (such as programming style and aesthetics) that aren't easily done via the auto-graders.  Most of these peer-graded assignments are optional, so they do not count towards your final grade at all.  Moreover, the "20% penalty" for not completing the peer reviews also does not count towards your final grade for optional peer-graded assignments.
