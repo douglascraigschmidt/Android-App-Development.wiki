@@ -406,4 +406,4 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 
 63. <a name="63"></a>**What are optional peer-graded assignments?**
 
-     There are some peer-graded assignments that are intended to provide learners with additional feedback on software design and programming issues (such as programming style and aesthetics) that aren't easily done via the auto-graders.  Most of these peer-graded assignments are optional, so they do not count towards your final grade at all.  Moreover, the "20% penalty" for not completing the peer reviews also does not count towards your final grade for optional peer-graded assignments.
+     There are some peer-graded assignments that are intended to provide learners with additional feedback on software design and programming issues (such as programming style and aesthetics) that aren't easily done via the auto-graders.  Most of these peer-graded assignments are optional, so they do not count towards your final grade at all.  
