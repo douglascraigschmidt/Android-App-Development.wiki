@@ -63,6 +63,7 @@
 61. [Why am I getting weird errors from Android Studio?](#61)
 62. [Can we access the quizzes and programming assignments if we're just auditing the MOOCs?](#62)
 63. [What are optional peer-graded assignments?](#63)
+64. [Why does the auto-grader respond with "Please try again after some time while we look at resolving this issue"?](#64)
 
 ## FAQ
 
@@ -407,3 +408,8 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 63. <a name="63"></a>**What are optional peer-graded assignments?**
 
      There are some peer-graded assignments that are intended to provide learners with additional feedback on software design and programming issues (such as programming style and aesthetics) that aren't easily done via the auto-graders.  Most of these peer-graded assignments are optional, so they do not count towards your final grade at all.  
+
+64. <a name="64"></a>**Why does the auto-grader respond with "Please try again after some time while we look at resolving this issue"?**
+
+     The auto-grader will issue this message when the Coursera servers are overloaded and are unable to handle the large bursts of assignment submissions. This message may also possible occur when the Coursera servers are being updated or are undergoing short-term maintenance. To avoid receiving this message during peek periods,  please wait for 20 or 30 minutes and then re-submit your assignment. 
+
