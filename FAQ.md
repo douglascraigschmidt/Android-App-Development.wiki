@@ -64,6 +64,7 @@
 62. [Can we access the quizzes and programming assignments if we're just auditing the MOOCs?](#62)
 63. [What are optional peer-graded assignments?](#63)
 64. [Why does the auto-grader respond with "Please try again after some time while we look at resolving this issue"?](#64)
+65. [What happens if I can't complete all the programming assignments by the stated deadlines?](#65)
 
 ## FAQ
 
@@ -413,3 +414,7 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 
      The auto-grader will issue this message when the Coursera servers are overloaded and are unable to handle the large bursts of assignment submissions. This message may also possible occur when the Coursera servers are being updated or are undergoing short-term maintenance. To avoid receiving this message during peek periods,  please wait for 20 or 30 minutes and then re-submit your assignment. 
 
+65. <a name="65"></a>**What happens if I can't complete all the programming assignments by the stated deadlines?**
+
+     If you're not able to complete the programming assignments by the stated deadlines you'll get automatically bumped
+into the next offering of the MOOC, which typically every couple of weeks.  Moreover, you won't lose any of the quiz and assignment credits you have obtained so far.
