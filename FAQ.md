@@ -63,8 +63,7 @@
 61. [Why am I getting weird errors from Android Studio?](#61)
 62. [Can we access the quizzes and programming assignments if we're just auditing the MOOCs?](#62)
 63. [What are optional peer-graded assignments?](#63)
-64. [Why does the auto-grader respond with "Please try again after some time while we look at resolving this issue"?](#64)
-65. [What happens if I can't complete all the programming assignments by the stated deadlines?](#65)
+64. [What happens if I can't complete all the programming assignments by the stated deadlines?](#64)
 
 ## FAQ
 
@@ -393,6 +392,8 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
        The auto-grader runs on servers hosted by the Coursera platform and sometimes you'll get a message from it saying that "Grading failed".  The typically reason the auto-grader fails is because your submission takes too long to because you're using the wrong type of Java collection (e.g., an ArrayList instead of a HashMap) or you have an infinite loop in your code.  Another reason your submission may run to long is if you have lots of logging messages, in which case the unit tests will timeout and you'll get a 'Grading failed' message.  Therefore, make sure to think carefully about your implementation decisions and comment out your logging messages before submitting your solutions.
 
+       In some circumstances the auto-grader may respond with "Please try again after some time while we look at resolving this issue" or "Your solution can'tbe autograded, try later". The auto-grader will issue these messages when the Coursera servers are overloaded and are unable to handle the large bursts of assignment submissions. These messages may also occur when the Coursera servers are being updated or are undergoing short-term maintenance. To avoid receiving these messages during peak periods please wait for 20 or 30 minutes and then re-submit your assignment.  If this problem persists please contact Coursera since they may be unaware of these outages with their servers.
+
 60. <a name="60"></a>**What needs to be done to pass these MOOCs?**
 
     To pass a MOOC learners must complete every graded quiz, auto-graded assignment, and peer-graded assignment at or above the passing percentage, which is 80% of the total number of points per quiz or assignment.  Please note that most of the peer-graded assignments are *optional* so they are just there to provide you with additional feedback and don't count towards your final grade.
@@ -408,12 +409,8 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 
 63. <a name="63"></a>**What are optional peer-graded assignments?**
 
-     There are some peer-graded assignments that are intended to provide learners with additional feedback on software design and programming issues (such as programming style and aesthetics) that aren't easily done via the auto-graders.  Most of these peer-graded assignments are optional, so they do not count towards your final grade at all.  
+     There are some peer-graded assignments that are intended to provide learners with additional feedback on software design and programming issues (such as programming style and aesthetics) that aren't easily done via the auto-graders.  Most of these peer-graded assignments are optional, so they do not count towards your final grade at all.   
 
-64. <a name="64"></a>**Why does the auto-grader respond with "Please try again after some time while we look at resolving this issue"?**
-
-     The auto-grader will issue this message when the Coursera servers are overloaded and are unable to handle the large bursts of assignment submissions. This message may also possible occur when the Coursera servers are being updated or are undergoing short-term maintenance. To avoid receiving this message during peek periods,  please wait for 20 or 30 minutes and then re-submit your assignment. 
-
-65. <a name="65"></a>**What happens if I can't complete all the programming assignments by the stated deadlines?**
+64. <a name="64"></a>**What happens if I can't complete all the programming assignments by the stated deadlines?**
 
     These MOOCs are self-paced, i.e., even if you miss some deadlines, you can still submit any work until the current session ends and after the current session ends you are welcome to switch to the next session (sessions typically start every couple of weeks) with all your already finished work transferred automatically to the new session so you can continue from where you left off in the previous session. Therefore, if you're not able to complete the programming assignments by the stated deadlines you'll get automatically re-enrolled into the next offering of the MOOC, which is typically every couple of weeks.  Moreover, you won't lose any of the quiz and assignment credits you have obtained so far.
