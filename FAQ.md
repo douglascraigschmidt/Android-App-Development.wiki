@@ -64,7 +64,7 @@
 62. [Can we access the quizzes and programming assignments if we're just auditing the MOOCs?](#62)
 63. [What are optional peer-graded assignments?](#63)
 64. [What happens if I can't complete all the programming assignments by the stated deadlines?](#64)
-
+65. [I submitted a long time ago so why have I received only a few "feedback on my submission" notices?](#65)
 ## FAQ
 
 1.  <a name="1"></a>**What are the course learning objectives?**
@@ -414,3 +414,7 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 64. <a name="64"></a>**What happens if I can't complete all the programming assignments by the stated deadlines?**
 
     These MOOCs are self-paced, i.e., even if you miss some deadlines, you can still submit any work until the current session ends and after the current session ends you are welcome to switch to the next session (sessions typically start every couple of weeks) with all your already finished work transferred automatically to the new session so you can continue from where you left off in the previous session. Therefore, if you're not able to complete the programming assignments by the stated deadlines you'll get automatically re-enrolled into the next offering of the MOOC, which is typically every couple of weeks.  Moreover, you won't lose any of the quiz and assignment credits you have obtained so far.
+
+65. <a name="65"></a>**I submitted my assignment a long time ago, so why have I received only a few "feedback on my submission" email notifications?**
+
+    The Peer Review submission system will only send you "New feedback on you submission" email notifications when one of your peer evaluators fills in and posts comments in the "Comments" box at the bottom of the submission form. If your peer evaluators do not fill in this comment box or fail to click the "post" button, then you will not receive the "New Feedback on your submission" email notification, even though the peer has submitted the actual full evaluation. Once Coursera has received all the required peer evaluations for the assignment, you will be notified with your final grade and you can review the results of all peer evaluations by navigating to your assignment's "My Submission" page.
