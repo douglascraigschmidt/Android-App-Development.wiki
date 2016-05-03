@@ -414,7 +414,9 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 
 64. <a name="64"></a>**What happens if I can't complete all the programming assignments by the stated deadlines?**
 
-    These MOOCs are self-paced, i.e., even if you miss some deadlines, you can still submit any work until the current session ends and after the current session ends you are welcome to switch to the next session (sessions typically start every couple of weeks) with all your already finished work transferred automatically to the new session so you can continue from where you left off in the previous session. Therefore, if you're not able to complete the programming assignments by the stated deadlines you'll get automatically re-enrolled into the next offering of the MOOC, which is typically every couple of weeks.  Moreover, you won't lose any of the quiz and assignment credits you have obtained so far.
+    These MOOCs are self-paced, i.e., even if you miss some deadlines, you can still submit any work until the current session ends and after the current session ends you are welcome to switch to the next session (sessions typically start every couple of weeks) with all your already finished work transferred automatically to the new session so you can continue from where you left off in the previous session. Therefore, if you're not able to complete the programming assignments by the stated deadlines you can automatically re-enroll yourself into the next offering of the MOOC (which restarts every couple of weeks) by "clicking a button," i.e., at the end of the current MOOC you'll get a message with a link to the next offering, which you can simply click to re-enroll.
+
+Moreover, you won't lose any of the quiz and assignment credits you have obtained so far.
 
 65. <a name="65"></a>**I submitted my assignment a long time ago, so why have I received only a few "feedback on my submission" email notifications?**
 
