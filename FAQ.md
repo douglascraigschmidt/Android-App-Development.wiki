@@ -427,4 +427,4 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 
         Run '<NameOfUnitTestFile>' 
          
-    menu option (or simply type Ctrl-Shift-F10) . This will run your unit tests locally and immediately provide you with feedback if your implementation does not compile due to an error in your method signatures.
+    menu option (or simply type Ctrl-Shift-F10), which will run your unit tests locally and immediately provide you with feedback if your implementation does not compile due to an error in your method signatures.
