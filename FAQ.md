@@ -65,6 +65,7 @@
 63. [What are optional peer-graded assignments?](#63)
 64. [What happens if I can't complete all the programming assignments by the stated deadlines?](#64)
 65. [I submitted a long time ago so why have I received only a few "feedback on my submission" notices?](#65)
+66. [When I submit my assignment, the auto-grader is reporting "Compile Error: Error 37". What doe this mean?](#66)
 
 ## FAQ
 
@@ -419,3 +420,7 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 65. <a name="65"></a>**I submitted my assignment a long time ago, so why have I received only a few "feedback on my submission" email notifications?**
 
     The Peer Review submission system will only send you "New feedback on you submission" email notifications when one of your peer evaluators fills in and posts comments in the "Comments" box at the bottom of the submission form. If your peer evaluators do not fill in this comment box or fail to click the "post" button, then you will not receive the "New Feedback on your submission" email notification, even though the peer has submitted the actual full evaluation. Once Coursera has received all the required peer evaluations for the assignment, you will be notified with your final grade and you can review the results of all peer evaluations by navigating to your assignment's "My Submission" page.
+
+66. <a name="66"></a>**When I submit my assignment, the auto-grader is reporting "Compile Error: Error 37". What doe this mean?**
+
+        Error 37 means that the project code you submitted does not compile when linked and run by the automated unit test file. Although you may find that your code compiles and runs on your Android device, this does not mean that your code will compile when run with the auto-grader unit test file. The auto-grader unit test file expects your code to strictly follow the class method and member definitions outlined in the PDF instructions that accompany your assignment. The unit test code will make calls directly into your classes to test your implementation and if any of your calls members or methods do not conform EXACTLY with the specifications in the PDF document, then you will receive this error from the auto-grader. To ensure that this error does not occur, please right-click on the java unit test file in your project test folder and click the "Run '<NameOfUnitTestFile>'" menu option (or simply type Ctrl-Shift-F10) . This will run your unit tests locally and immediately provide you with feedback if your implementation does not compile due to an error in your member naming or method signatures
