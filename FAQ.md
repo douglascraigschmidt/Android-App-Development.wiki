@@ -209,7 +209,7 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
 25.  <a name="25"></a>**Where are the slides and source code presented in the videos and the code skeletons provided for the programming assignments?**
 
-    PDF versions of the slides will be available for download after the videos are released onto the MOOC websites each week. The PDF versions of the slides have clickable links to make it easy to navigate to the supplemental material referenced in the slides.  The source code examples referenced in the slides can be obtained by clicking on the corresponding links.
+    PDF versions of the slides are available for download along with the videos. The PDFs are available below the videos. The PDF versions of the slides have clickable links to make it easy to navigate to the supplemental material referenced in the slides.  The source code examples referenced in the slides can be obtained by clicking on the corresponding links.
 
     We've created GitHub repositories for the MOOC assignments and examples. The repository can be accessed [here](https://github.com/douglascraigschmidt/Android-App-Development). You can either install/use GitHub to access each folder in the repository (as described [here](https://class.coursera.org/posaconcurrency-003/wiki/Installing_and_Using_Eclipse_and_Git "Link: https://class.coursera.org/posaconcurrency-003/wiki/Installing_and_Using_Eclipse_and_Git")) or you can download it in a single zip file. We recommend you learn to use Git rather than downloading the zip file.
 
