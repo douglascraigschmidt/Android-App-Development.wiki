@@ -388,7 +388,7 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
         mOut.print("Hello");
 
-    You can use mOut to print a string to the user in any method where the mOut field is visible.  You can also pass mOut as a parameter to other helper methods, as needed.
+    You can use mOut to print a string to the user in any method where the mOut field is visible.  You can also pass mOut as a parameter to other helper methods, as needed.  Make sure your code does *not* use System.out to print any data or else the auto-grader will fail!
 
 59. <a name="59"></a>**Why are my submissions to the auto-grader failing?**
 
