@@ -243,7 +243,7 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
 32.  <a name="32"></a>**Will there be much flexibility in the schedule of deadlines for programming assignments in these MOOCs?**
 
-   There is no flexibility in scheduling the deadlines in these MOOCs. However, there is no late penalty for submitting after an assignment's due date - you just need to pass before the session ends. Keep in mind that some Peer Review assignments may have a deadline restricting submission after 7 days past the due date. If you are not able to complete the course in this session a new session should start every few weeks. Your progress from this session will carry over to any future sessions.
+   There is no flexibility in scheduling the deadlines in these MOOCs. However, there is no late penalty for submitting after an assignment's due date - you just need to pass before the session ends. Keep in mind that some Peer Review assignments may have a deadline restricting submission after 7 days past the due date. If you are not able to complete the course in this session a new session should start every few weeks. Your progress from this session will carry over to any future sessions, as discussed in [FAQ item #64](#64).
 
 33.  <a name="33"></a>**How closely aligned will the programming assignments be between MOOCs in the MoCCA Specialization?**
 
