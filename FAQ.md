@@ -66,6 +66,8 @@
 64. [What happens if I can't complete all the programming assignments by the stated deadlines?](#64)
 65. [I submitted a long time ago so why have I received only a few "feedback on my submission" notices?](#65)
 66. [What does it mean when the auto-grader reports "Compile Error: Error 37"?](#66)
+67. [Where is the source code for the examples in the Android Studio lessons?](#67)
+
 
 ## FAQ
 
@@ -428,3 +430,7 @@ installation or copying process.  To fix this problem, therefore, we recommend y
         Run '<NameOfUnitTestFile>' 
          
     menu option (or simply type Ctrl-Shift-F10), which will run your unit tests locally and immediately provide you with feedback if your implementation does not compile due to an error in your method signatures.
+
+67. <a name="67"></a>**Where is the source code for the examples in the lessons from the Android Studio module?**
+
+    The example code shown in the lessons from the Android Studio module is simply the example code from the subsequent modules, which can be downloaded from the MOOC website, e.g., [here](https://www.coursera.org/learn/java-for-android/supplement/7U72d/example-files-account).
