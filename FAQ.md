@@ -66,7 +66,7 @@
 64. [What happens if I can't complete all the programming assignments by the stated deadlines?](#64)
 65. [I submitted a long time ago so why have I received only a few "feedback on my submission" notices?](#65)
 66. [What does it mean when the auto-grader reports "Compile Error: Error 37"?](#66)
-67. [Where is the source code for the examples in the Android Studio lessons?](#67)
+67. [Where is the source code for the examples in the lessons in the Android Studio module?](#67)
 
 
 ## FAQ
