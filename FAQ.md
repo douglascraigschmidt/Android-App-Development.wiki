@@ -395,11 +395,10 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 59. <a name="59"></a>**Why are my submissions to the auto-grader failing?**
 
        The auto-grader runs on servers hosted by the Coursera platform and sometimes you'll get a message from it saying that "Grading failed".  The auto-grader typically fails because your submission takes too long to run, which can occur for several reasons
-
     *   You're using the wrong type of Java collection (e.g., an ArrayList instead of a HashMap or HashSet)
     *   You have an O(n^2) solution when an O(n) solution is possible for a single simulation run.
     *   You have an infinite loop in your code
-    *   You have lots of logging messages, in which case the unit tests will timeout and you'll get a 'Grading failed' message. 
+    *   You have lots of logging messages, in which case the tests timeout and you'll get a 'Grading failed' message. 
 
        Therefore, make sure to consider your implementation decisions carefully, think about the problem some more and try different ways of representing the data you need to keep track of, and comment out your logging messages before submitting your solutions.
 
