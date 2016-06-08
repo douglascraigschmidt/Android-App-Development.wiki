@@ -395,14 +395,18 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 59. <a name="59"></a>**Why are my submissions to the auto-grader failing?**
 
        The auto-grader runs on servers hosted by the Coursera platform and sometimes you'll get a message from it saying that "Grading failed".  The auto-grader typically fails because your submission takes too long to run, which can occur for several reasons
-    *   You're using the wrong type of Java collection (e.g., an ArrayList instead of a HashMap or HashSet)
+
+    *   You're using the wrong type of Java collection (e.g., an ArrayList instead of a HashMap or HashSet).
+
     *   You have an O(n^2) solution when an O(n) solution is possible for a single simulation run.
-    *   You have an infinite loop in your code
+
+    *   You have an infinite loop in your code.
+
     *   You have lots of logging messages, in which case the tests timeout and you'll get a 'Grading failed' message. 
 
-       Therefore, make sure to consider your implementation decisions carefully, think about the problem some more and try different ways of representing the data you need to keep track of, and comment out your logging messages before submitting your solutions.
+    Therefore, make sure to consider your implementation decisions carefully, think about the problem some more and try different ways of representing the data you need to keep track of, and comment out your logging messages before submitting your solutions.
 
-       In some circumstances the auto-grader may respond with "Please try again after some time while we look at resolving this issue" or "Your solution can't be autograded, try later". The auto-grader will issue these messages when the Coursera servers are overloaded and are unable to handle the large bursts of assignment submissions. These messages may also occur when the Coursera servers are being updated or are undergoing short-term maintenance. To avoid receiving these messages during peak periods please wait for 20 or 30 minutes and then re-submit your assignment.  If this problem persists please contact Coursera since they may be unaware of these outages with their servers.
+    In some circumstances the auto-grader may respond with "Please try again after some time while we look at resolving this issue" or "Your solution can't be autograded, try later". The auto-grader will issue these messages when the Coursera servers are overloaded and are unable to handle the large bursts of assignment submissions. These messages may also occur when the Coursera servers are being updated or are undergoing short-term maintenance. To avoid receiving these messages during peak periods please wait for 20 or 30 minutes and then re-submit your assignment.  If this problem persists please contact Coursera since they may be unaware of these outages with their servers.
 
 60. <a name="60"></a>**What needs to be done to pass these MOOCs?**
 
