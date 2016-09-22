@@ -255,7 +255,7 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
     Programming assignments will be released via instructions on the MOOC websites. As long as you're using Git correctly you should have no problems merging these changes into your local copies. 
 
-     Every peer-assessed programming assignment will be managed by the Coursera Peer Assessment mechanism to do the actual submissions and evaluations.  The criteria for peer assessment will be specified in each assignment.
+     Every peer-assessed programming assignment will be managed by the Coursera Peer Assessment mechanism to do the actual submissions and evaluations.  The criteria for peer assessment will be specified in each assignment.  
 
 35.  <a name="35"></a>**Will the links in the MOOC lecture videos be made clickable and/or consolidated into a single convenient location?**
 
