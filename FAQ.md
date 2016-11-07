@@ -68,8 +68,7 @@
 66. [What does it mean when the auto-grader reports "Compile Error: Error 37"?](#66)
 67. [Where is the source code for the examples in the lessons in the Android Studio module?](#67)
 68. [Why aren't there graded programming assignments in MOOCs 2 and 3?](#68)
-
-
+69. [Where can we learn more about the HaMeR and AsyncTask concurrency frameworks?](#69)
 
 ## FAQ
 
@@ -450,3 +449,7 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 68. <a name="68"></a>**Why aren't there graded programming assignments in MOOCs 2 and 3?**
 
     There are serious bugs in the emulators distributed with the Android 23 and 24 API level that prevent it from being used with Docker containers.  Since the Coursera auto-grading system requires the use of Docker containers we've not been able to get the auto-graders working for the assignments in MOOCs 2 and 3.  There are also limitations with Coursera's peer evaluation system that make it unsuitable for graded peer-reviewed assignments. As a result, all the peer evaluate programming assignments for MOOCs 2 and 3 are optional.  If/when later versions of Android work reliably with Docker containers we'll revisit the use of auto-graded solutions.  Until then, you can use the Espresso-based regression tests to check whether your solutions for the assignments are correct.
+
+69. <a name="69"></a>**Where can we learn more about the HaMeR and AsyncTask concurrency frameworks?**
+
+     More information about the HaMeR and AsyncTask concurrency frameworks is available [here](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4KSJPUyaQCj7x--NQ6kvcX), particularly videos 32-38. 
