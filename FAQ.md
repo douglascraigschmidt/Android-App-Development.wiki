@@ -69,6 +69,7 @@
 67. [Where is the source code for the examples in the lessons in the Android Studio module?](#67)
 68. [Why aren't there graded programming assignments in MOOCs 2 and 3?](#68)
 69. [Where can we learn more about the HaMeR and AsyncTask concurrency frameworks?](#69)
+70. [Are Fragments covered in this Specialization?](#70)
 
 ## FAQ
 
@@ -453,3 +454,7 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 69. <a name="69"></a>**Where can we learn more about the HaMeR and AsyncTask concurrency frameworks?**
 
      More information about the HaMeR and AsyncTask concurrency frameworks is available [here](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4KSJPUyaQCj7x--NQ6kvcX), particularly videos 32-38. 
+
+70. <a name="70"></a>**Are Fragments covered in this Specialization?**
+
+     Fragments are covered in Prof. Adam Porter's MOOCs on [Programming Mobile Applications for Android Handheld Systems: Part 1](https://www.coursera.org/learn/android-programming) and [Programming Mobile Applications for Android Handheld Systems: Part 2](https://www.coursera.org/learn/android-programming-2).
