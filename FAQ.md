@@ -70,6 +70,7 @@
 68. [Why aren't there graded programming assignments in MOOCs 2 and 3?](#68)
 69. [Where can we learn more about the HaMeR and AsyncTask concurrency frameworks?](#69)
 70. [Are Fragments covered in this Specialization?](#70)
+71. [Are there walkthroughs for the MOOC assignment solutions?](#71)
 
 ## FAQ
 
@@ -458,3 +459,7 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 70. <a name="70"></a>**Are Fragments covered in this Specialization?**
 
      Fragments are covered in Prof. Adam Porter's MOOCs on [Programming Mobile Applications for Android Handheld Systems: Part 1](https://www.coursera.org/learn/android-programming) and [Programming Mobile Applications for Android Handheld Systems: Part 2](https://www.coursera.org/learn/android-programming-2).
+
+71 <a name="71"></a>**Are there walkthroughs for the MOOC assignment solutions?**
+
+     No, there are no walkthroughs for MOOC assignment solutions.  Due to the way that Coursera's new MOOC content management platform works the moment an assignment solution is made available the assignment becomes worthless since anyone can simply watch the walkthrough and resubmit their assignment for full credit.  If/when Coursera changes their platform we'll reconsider this, but until then there are now solution walkthroughs.
