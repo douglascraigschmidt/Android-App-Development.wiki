@@ -71,6 +71,7 @@
 69. [Where can we learn more about the HaMeR and AsyncTask concurrency frameworks?](#69)
 70. [Are Fragments covered in this Specialization?](#70)
 71. [Are there walkthroughs for the MOOC assignment solutions?](#71)
+72. [Where can we learn how to use Git and GitLab?](#72)
 
 ## FAQ
 
@@ -463,3 +464,7 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 71 <a name="71"></a>**Are there walkthroughs for the MOOC assignment solutions?**
 
      No, there are no walkthroughs for MOOC assignment solutions.  Due to the way that Coursera's new MOOC content management platform works the moment an assignment solution is made available the assignment becomes worthless since anyone can simply watch the walkthrough and resubmit their assignment for full credit.  If/when Coursera changes their platform we'll reconsider this, but until then there are now solution walkthroughs.
+
+72 <a name="72"></a>**Where can we learn how to use Git and GitLab?**
+
+     [Week 1](https://www.coursera.org/learn/androidapps/home/week/1) of our MOOC on [Android App Components](https://www.coursera.org/learn/androidapps/) contains a module that covers how to use Git and Gitlab in detail, so please watch that material.
