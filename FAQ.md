@@ -467,7 +467,7 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 
 72. <a name="72"></a>**Where can we learn how to use Git and GitLab?**
 
-     [Week 1](https://www.coursera.org/learn/androidapps/home/week/1) of our MOOC on [Android App Components](https://www.coursera.org/learn/androidapps/) contains a module that covers how to use Git and Gitlab in detail, so please watch that material.
+     [Week 1](https://www.coursera.org/learn/androidapps/home/week/1) of our first MOOC on [Android App Components](https://www.coursera.org/learn/androidapps/) contains a module that covers how to use Git and Gitlab in detail, so please watch that material.
 
 
 
