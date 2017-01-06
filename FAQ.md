@@ -457,10 +457,6 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 
      More information about the HaMeR and AsyncTask concurrency frameworks is available [here](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4KSJPUyaQCj7x--NQ6kvcX), particularly videos 32-38. 
 
-70. <a name="70"></a>**Are Fragments covered in this Specialization?**
-
-     Fragments are covered in Prof. Adam Porter's MOOCs on [Programming Mobile Applications for Android Handheld Systems: Part 1](https://www.coursera.org/learn/android-programming) and [Programming Mobile Applications for Android Handheld Systems: Part 2](https://www.coursera.org/learn/android-programming-2).
-
 71 <a name="71"></a>**Are there walkthroughs for the MOOC assignment solutions?**
 
      No, there are no walkthroughs for MOOC assignment solutions.  Due to the way that Coursera's new MOOC content management platform works the moment an assignment solution is made available the assignment becomes worthless since anyone can simply watch the walkthrough and resubmit their assignment for full credit.  If/when Coursera changes their platform we'll reconsider this, but until then there are now solution walkthroughs.
@@ -468,3 +464,8 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 72 <a name="72"></a>**Where can we learn how to use Git and GitLab?**
 
      [Week 1](https://www.coursera.org/learn/androidapps/home/week/1) of our MOOC on [Android App Components](https://www.coursera.org/learn/androidapps/) contains a module that covers how to use Git and Gitlab in detail, so please watch that material.
+
+70. <a name="70"></a>**Are Fragments covered in this Specialization?**
+
+     Fragments are covered in Prof. Adam Porter's MOOCs on [Programming Mobile Applications for Android Handheld Systems: Part 1](https://www.coursera.org/learn/android-programming) and [Programming Mobile Applications for Android Handheld Systems: Part 2](https://www.coursera.org/learn/android-programming-2).
+
