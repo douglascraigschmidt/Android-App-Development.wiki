@@ -71,7 +71,8 @@
 69. [Where can we learn more about the HaMeR and AsyncTask concurrency frameworks?](#69)
 70. [Are Fragments covered in this Specialization?](#70)
 71. [Are there walkthroughs for the MOOC assignment solutions?](#71)
-72. [Where can we learn how to use Git and GitLab?](#72)
+72. [Where can we learn how to install Git and GitLab?](#72)
+73. [Where can we learn how to use Git and GitLab?](#73)
 
 ## FAQ
 
@@ -99,7 +100,7 @@
 
 4.  <a name="4"></a>**How do these MOOCs compare/contrast with courses at Vanderbilt?**
 
-    The material in these MOOCs are based on freshmen and sophomore-level undergraduate courses taught at Vanderbilt, such as the [CS 101]() and [CS 251](http://www.dre.vanderbilt.edu/~schmidt/cs251) courses, which focus on teaching mobile software development at both a conceptual level (e.g., an understanding of software patterns, object-oriented design, and frameworks) and a practical level (e.g., experience programming Android applications using Java, [Android Studio](http://developer.android.com/sdk), and [Git](http://www.gitlab.com)). Learners in the Vanderbilt courses are expected to be capable with learning with Java, Android Studio, and source code control systems and capable of mastering new material without significant hand-holding by the teaching staff. Naturally, the quizzes, programming assignments, and degree of feedback for the Vanderbilt courses are somewhat different from the MOOCs since the Vanderbilt courses have many fewer learners (instead of ~20,000 learners), which enables significantly more personalized guidance and in-depth assessments from the teaching staff that can't be replicated in a MOOC (yet).
+    The material in these MOOCs are based on freshmen and sophomore-level undergraduate courses taught at Vanderbilt, such as the [CS 101] and [CS 251](http://www.dre.vanderbilt.edu/~schmidt/cs251) courses, which focus on teaching mobile software development at both a conceptual level (e.g., an understanding of software patterns, object-oriented design, and frameworks) and a practical level (e.g., experience programming Android applications using Java, [Android Studio](http://developer.android.com/sdk), and [Git](http://www.gitlab.com)). Learners in the Vanderbilt courses are expected to be capable with learning with Java, Android Studio, and source code control systems and capable of mastering new material without significant hand-holding by the teaching staff. Naturally, the quizzes, programming assignments, and degree of feedback for the Vanderbilt courses are somewhat different from the MOOCs since the Vanderbilt courses have many fewer learners (instead of ~20,000 learners), which enables significantly more personalized guidance and in-depth assessments from the teaching staff that can't be replicated in a MOOC (yet).
 
 5.  <a name="5"></a>**What are your assumptions about--and expectations for--learners taking this MOOC?**
 
@@ -465,7 +466,11 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 
      No, there are no walkthroughs for MOOC assignment solutions.  Due to the way that Coursera's new MOOC content management platform works the moment an assignment solution is made available the assignment becomes worthless since anyone can simply watch the walkthrough and resubmit their assignment for full credit.  If/when Coursera changes their platform we'll reconsider this, but until then there are now solution walkthroughs.
 
-72. <a name="72"></a>**Where can we learn how to use Git and GitLab?**
+72. <a name="72"></a>**Where can we learn how to install Git and GitLab?**
+
+     We have created a supplemental video on [Git Installation and Configuration](https://www.youtube.com/watch?v=2xRq1hGs6iw) that walks you through installing git-bash on Windows and setting up a secure SSH connection between gitlab and your development machine.  Another supplemental video on [Git Usage](https://www.youtube.com/watch?v=0obeWPk4HaI) covers most of the material from the Git module described in [FAQ item 734](#73).
+
+73. <a name="73"></a>**Where can we learn how to use Git and GitLab?**
 
      [Week 1](https://www.coursera.org/learn/androidapps/home/week/1) of our first MOOC on [Android App Components](https://www.coursera.org/learn/androidapps/) contains a module that covers how to use Git and GitLab in detail, so please watch that material if you are new to these technologies and tools.
 
