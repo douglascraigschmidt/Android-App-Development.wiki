@@ -73,6 +73,7 @@
 71. [Are there walkthroughs for the MOOC assignment solutions?](#71)
 72. [Where can we learn how to install Git and GitLab?](#72)
 73. [Where can we learn how to use Git and GitLab?](#73)
+74. [How can we fix errors with Android emulator/device?](#74)
 
 ## FAQ
 
@@ -473,6 +474,18 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 73. <a name="73"></a>**Where can we learn how to use Git and GitLab?**
 
      [Week 1](https://www.coursera.org/learn/androidapps/home/week/1) of our first MOOC on [Android App Components](https://www.coursera.org/learn/androidapps/) contains a module that covers how to use Git and GitLab in detail, so please watch that material if you are new to these technologies and tools.
+
+74. <a name="74"></a>**How can we fix errors with Android emulator/device?**
+
+    If you get the following error when trying to install your App onto an emulator/device:
+
+        E/InstantRun: Failed to create directory <Some path>
+        E/InstantRun: Couldn't create dex code folder
+        W/InstantRun: No instant run dex files added to classpath
+        D/AndroidRuntime: Shutting down VM
+
+    then make sure your application's AndroidManifest file declares the target Activity, Service, ContentProvider, etc.
+Also, make sure your Application's "buildToolsVersion" is up to date to the most recent version.
 
 
 
