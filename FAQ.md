@@ -74,6 +74,7 @@
 72. [Where can we learn how to install Git and GitLab?](#72)
 73. [Where can we learn how to use Git and GitLab?](#73)
 74. [How can we fix errors with Android emulator/device?](#74)
+75. [Where are the online resources for the Engineering Android Apps MOOC?](#75)
 
 ## FAQ
 
@@ -487,5 +488,8 @@ installation or copying process.  To fix this problem, therefore, we recommend y
     then make sure your application's AndroidManifest file declares the target Activity, Service, ContentProvider, etc.
 Also, make sure your Application's "buildToolsVersion" is up to date to the most recent version.
 
+75. <a name="75"></a>**Where are the online resources for the Engineering Android Apps MOOC?**
+
+    These resources are available [here](https://github.com/juleswhite/coursera-sustainable-apps).
 
 
