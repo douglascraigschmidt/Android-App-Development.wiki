@@ -204,13 +204,19 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
 23.  <a name="23"></a>**Which versions of software are required for these MOOCs**
 
-    The following software is required for these MOOCs:
+    The following software is required for MOOC 1 (Java for Android) in this specialization:
+
+    *   Android version 5.x (e.g., API version 22), also known as "Lollipop"
+    *   Java 7
+    *   Android Studio version 2.1.x or later (whichever you prefer)
+
+    Likewise, the following software is required for MOOCs 2, 3, and 4 in this specialization:
 
     *   Android version 7.x (e.g., API version 24), also known as "Nougat"
     *   Java 8
     *   Android Studio version 2.1.x or later (whichever you prefer)
 
-    You're welcome to use whatever Android version works best for you during development, but make sure that your solution works with API version 24 so that everyone is using the same version to avoid inconsistencies during the assessments.  In addition, Coursera recommends using the Chrome and Firefox browsers to view the course material. There's also a [mobile app](https://learner.coursera.help/hc/en-us/articles/201522945-Recommended-Browsers-and-Devices) for Coursera MOOC, as well.
+    You're welcome to use whatever Android version works best for you during development, but make sure that your solution works with the versions listed above so that everyone is using the same version to avoid inconsistencies during the assessments.  In addition, Coursera recommends using the Chrome and Firefox browsers to view the course material. There's also a [mobile app](https://learner.coursera.help/hc/en-us/articles/201522945-Recommended-Browsers-and-Devices) for Coursera MOOC, as well.
 
 24.  <a name="24"></a>**Can learners use programming language [X] for the course?**
 
