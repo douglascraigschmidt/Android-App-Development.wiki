@@ -502,7 +502,7 @@ Also, make sure your Application's "buildToolsVersion" is up to date to the most
 
     Like other Coursera Specializations, the Capstone project course is only available to students who receive a Verified Certificate in the Signature Track for the preceding MOOCs in the Android App Development Specialization. 
 
-77. <a name="77"></a>**What level of detail should be used for the design documents for the midpoint evaluation?*
+77. <a name="77"></a>**What level of detail should be used for the design documents for the midpoint evaluation?**
 
     The intent for the design documentation is to provide a relatively high-level overview of the design, with the focus on convincing the reviews that the proposed design will meet the various criteria addressed in rubrics based on the project specifications. The user-facing components could be described using some sort of "wire-frame" diagrams showing the key screens the user will see. The "backend" components on the device could be described via some diagrams outlining the software architecture at a high level, e.g., names of the key classes and interfaces with their responsibilities.  One good way to do this is to automatically generate UML diagrams from Java classes/interfaces that define key methods and relationships between classes/interfaces.  Please note that you are not required to creative "production quality" design documentation, which is beyond the scope of this Capstone. 
 
