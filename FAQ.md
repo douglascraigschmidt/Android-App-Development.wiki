@@ -498,4 +498,23 @@ Also, make sure your Application's "buildToolsVersion" is up to date to the most
 
     These resources are available [here](https://github.com/juleswhite/coursera-sustainable-apps).
 
+76. <a name="76"></a>**Who is eligible to take the Capstone project course?**
+
+    Like other Coursera Specializations, the Capstone project course is only available to students who receive a Verified Certificate in the Signature Track for the preceding MOOCs in the Android App Development Specialization. 
+
+77. <a name="77"></a>**What level of detail should be used for the design documents for the midpoint evaluation?*
+
+    The intent for the design documentation is to provide a relatively high-level overview of the design, with the focus on convincing the reviews that the proposed design will meet the various criteria addressed in rubrics based on the project specifications. The user-facing components could be described using some sort of "wire-frame" diagrams showing the key screens the user will see. The "backend" components on the device could be described via some diagrams outlining the software architecture at a high level, e.g., names of the key classes and interfaces with their responsibilities.  One good way to do this is to automatically generate UML diagrams from Java classes/interfaces that define key methods and relationships between classes/interfaces.  Please note that you are not required to creative "production quality" design documentation, which is beyond the scope of this Capstone. 
+
+78. <a name="78"></a>**What sort of feedback should we give to learners whose Milestone submissions are very sparse?**
+
+    If the Milestone submissions are incomplete, vague, contradictory, etc., then please do the learner a favor and hold them accountable for it. The purpose of these Milestone submissions is to ensure that each learner is in a position to succeed in their final submission of the Capstone project. If they don't demonstrate that they know what they are doing then they need to be aware that they are at risk for not passing the Capstone course. Naturally, providing useful feedback is great, though if the material is very sparse/incomprehensible then it may be hard to provide much useful feedback. 
+
+79. <a name="79"></a>**Is it permissible to reuse the code provided in the previous MOOCs for the Capstone project?**
+
+    It's fine to reuse portions code provided in previous MOOCs in the Android App Development Specialization, including the various examples provided in GitHub repositories associated with the previous MOOCs.  However, learners must provide substantial improvements/enhancements to any reused code so that their solutions represent their work, not simply copying what was provided earlier and claiming it as their Capstone project.
+
+80. <a name="80"></a>**Are learners allowed to work in teams or leverage work done by others in their solutions?**
+
+    No, learners must work individually on their projects.  Learners are welcome to use portions of their solutions to assignments in earlier MOOCs in the Specialization, example code provided by the instructors and course staff, or preexisting work (e.g., 3rd party libraries) that's licensed for reuse, as long as it's clear where all the code written by others besides each student is taken from. However, it's a violation of the Honor Code to get help from others for code or design artifacts created specifically for the Capstone project, including things like logos, bars, pictures, etc.
 
