@@ -75,6 +75,11 @@
 73. [Where can we learn how to use Git and GitLab?](#73)
 74. [How can we fix errors with Android emulator/device?](#74)
 75. [Where are the online resources for the Engineering Android Apps MOOC?](#75)
+76. [Who is eligible to take the Capstone project course?](#76)
+77. [What level of detail should be used for the design documents for the midpoint evaluation?](#77)
+78. [What sort of feedback should we give to learners whose Milestone submissions are very sparse?](#78)
+79. [Is it permissible to reuse the code provided in the previous MOOCs for the Capstone project?](#79)
+80. [Are learners allowed to work in teams or leverage work done by others in their solutions?](#80)
 
 ## FAQ
 
