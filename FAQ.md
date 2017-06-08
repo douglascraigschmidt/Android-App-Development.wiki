@@ -159,21 +159,21 @@
 
 13.  <a name="13"></a>**What are "Virtual Office Hours"?**
 
-    "Virtual Office Hours" (VOH) provide an opportunity for instructors to interact in real-time with learners once a week to answer questions about material covered in the video lectures, quizzes, and programming assignments. Google Hangout on the Air and YouTube are used as the means to engage with learners in VOH. All VOH sessions will be recorded, captioned, and uploaded to the Coursera website so learners can watch them at their convenience offline if they can't make it to the live VOH events. Likewise, questions post to the VOH discussion forums will be answered during the sessions. 
+       "Virtual Office Hours" (VOH) provide an opportunity for instructors to interact in real-time with learners once a week to answer questions about material covered in the video lectures, quizzes, and programming assignments. Google Hangout on the Air and YouTube are used as the means to engage with learners in VOH. All VOH sessions will be recorded, captioned, and uploaded to the Coursera website so learners can watch them at their convenience offline if they can't make it to the live VOH events. Likewise, questions post to the VOH discussion forums will be answered during the sessions. 
 
-    See [this paper](http://www.dre.vanderbilt.edu/~schmidt/PDF/POSA-MOOC.pdf) for more information on VOH. There are YouTube playlists containing VOH videos for the [2013](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4IcAmAvXPU794VydFkzKeF)and [2014](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp6CV41KZwZGLHo1gD7nbH-l) POSA MOOCs.  The VOH sessions for POA 2015 and beyond are integrated into the weekly videos.
+       See [this paper](http://www.dre.vanderbilt.edu/~schmidt/PDF/POSA-MOOC.pdf) for more information on VOH. There are YouTube playlists containing VOH videos for the [2013](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4IcAmAvXPU794VydFkzKeF)and [2014](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp6CV41KZwZGLHo1gD7nbH-l) POSA MOOCs.  The VOH sessions for POA 2015 and beyond are integrated into the weekly videos.
 
 14.  <a name="14"></a>**Will there be a Statement of Accomplishment or a "with distinction" certificate for learners who complete this class?**
 
-    No, the only documented way of receiving credit for this MOOC is via the Signature Track, where learners who achieve the stated criterial receive a "Verified Certificate." Moreover, there's only one track, i.e., there are no "normal" vs. "with distinction" tracks. If you want to be eligible to take the Capstone project course, you'll also need to follow the instructions described in the next FAQ entry below.
+       No, the only documented way of receiving credit for this MOOC is via the Signature Track, where learners who achieve the stated criterial receive a "Verified Certificate." Moreover, there's only one track, i.e., there are no "normal" vs. "with distinction" tracks. If you want to be eligible to take the Capstone project course, you'll also need to follow the instructions described in the next FAQ entry below.
 
 15.  <a name="15"></a>**Who is eligible to take the Specialization Capstone project course?**
 
-    Like all Coursera Specializations, the Capstone project course is only available to learners who take the Signature Track for the preceding MOOCs in the Specialization. Moreover, only learners in the Signature Track who receive a "Verified Certificate" in all preceding MOOCs *prior to the start* of the Capstone project course are eligible to enroll. 
+       Like all Coursera Specializations, the Capstone project course is only available to learners who take the Signature Track for the preceding MOOCs in the Specialization. Moreover, only learners in the Signature Track who receive a "Verified Certificate" in all preceding MOOCs *prior to the start* of the Capstone project course are eligible to enroll. 
 
 16.  <a name="16"></a>**Can the software examples shown in this MOOC be used by learners for the programming assignments and/or other projects?**
 
-    Yes, it's fine to use any of the example code provided by the teaching staff in programming assignment solutions.  Please see the <A HREF="http://www.dre.vanderbilt.edu/~schmidt/MOOC-license.html">MOOC open-source license</A> for details on how to use the software examples shown in this MOOC in other projects.
+       Yes, it's fine to use any of the example code provided by the teaching staff in programming assignment solutions.  Please see the <A HREF="http://www.dre.vanderbilt.edu/~schmidt/MOOC-license.html">MOOC open-source license</A> for details on how to use the software examples shown in this MOOC in other projects.
 
 17.  <a name="17"></a>**Why are fields in the example code and assignments prefixed with 'm'?**
 
