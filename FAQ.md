@@ -83,9 +83,9 @@
 
 ## FAQ
 
-1.  <a name="1"></a>**What are the course learning objectives?**
+1.  <a name="1"></a>**What are the Specialization learning objectives?**
 
-    Upon completing this course, learners should be able to:
+    Upon completing this specialization, learners should be able to:
 
     *   Understand the key object-oriented features needed to program Java for Android
 
@@ -95,11 +95,9 @@
 
 2.  <a name="2"></a>**What is the schedule of the MOOCs?**
 
-   These MOOCs run for 4 weeks.  We will hold weekly "Virtual Office Hours" (VOH), which will be held later in the week, typically starting at 11am eastern time via Google Hangout (the exact times will be posted to the Announcements page of the MOOC). In the VOH sessions we'll answer questions from learners and lead impromptu discussions with learners live via Google Hangout and YouTube. VOHs will continue until the end of the MOOC (i.e., even after the Live Lectures are done) so we can present our solutions to the assignments and learners can ask questions.  See [FAQ item #13](#13) for more information on VOH.
+    These MOOCs run for 4 weeks.  There will be periodic programming assignments that will have a deadline, which will be clearly marked on the MOOC websites and in the course calendar available by clicking on the calendar icon next to the "Upcoming Deadlines" label. This calendar is automatically updated as the material is released.  The programming assignments will be based on material covered in both the live and pre-recorded lectures (but not the Supplemental lectures discussed in [FAQ item #3](#3)).
 
-     There will be periodic programming assignments that will have a deadline, which will be clearly marked on the MOOC websites and in the course calendar available by clicking on the calendar icon next to the "Upcoming Deadlines" label. This calendar is automatically updated as the material is released.  The programming assignments will be based on material covered in both the live and pre-recorded lectures (but not the Supplemental lectures discussed in [FAQ item #3](#3)).
-
-     The programming assignments will be available online once the MOOC starts. Please see [FAQ item #34](#34) to learn how the programming assignments will be obtained, submitted, and assessed. Assignments will be due at least two weeks from when they are released. Likewise, there will be weekly quizzes, released by the middle of each week, though their due dates will all be the last day of class so you can take them as time permits. There won't be any "late dates" for quizzes since they are due the last day of class.
+    The programming assignments will be available online once the MOOC starts. Please see [FAQ item #34](#34) to learn how the programming assignments will be obtained, submitted, and assessed. Assignments will be due at least two weeks from when they are released. Likewise, there will be weekly quizzes, released by the middle of each week, though their due dates will all be the last day of class so you can take them as time permits. There won't be any "late dates" for quizzes since they are due the last day of class.
 
 3.  <a name="3"></a>**What is the Format of the MOOCs?**
 
@@ -203,9 +201,9 @@
 <li> Reading lots of pattern- and framework-oriented software (e.g., java.utils.concurrent, Android source code, the examples from these MOOCs, etc.) and mapping the patterns from the literature to the patterns in the software
 <li> Writing lots of pattern-/framework-oriented software and continually refactoring your code using different patterns to hone your intuition.
 </ul>
-Naturally, this process doesn't happen overnight - we've been doing this for 20+ years and we still learn something new nearly every day!  
+    Naturally, this process doesn't happen overnight - we've been doing this for 20+ years and we still learn something new nearly every day!  
 
-     Other videos about patterns and frameworks appeared in Section 2 and the Appendix of the [Spring 2013 offering of the POSA MOOC](http://www.dre.vanderbilt.edu/~schmidt/Coursera/spring-2013-posa.html). If you're a Safari online book club member you should check out the [Design Patterns in Java](http://www.dre.vanderbilt.edu/~schmidt/LiveLessons/) video training series that covers the "Gang-of-Four" design patterns.  You may also want to try implementing the assignments given in my [CS 282](http://www.dre.vanderbilt.edu/~schmidt/cs282/index.html#assignments "Link: http://www.dre.vanderbilt.edu/~schmidt/cs282/index.html#assignments") and [CS 251](http://www.dre.vanderbilt.edu/~schmidt/cs251/index.html#assignments) classes at Vanderbilt.
+    Other videos about patterns and frameworks appeared in Section 2 and the Appendix of the [Spring 2013 offering of the POSA MOOC](http://www.dre.vanderbilt.edu/~schmidt/Coursera/spring-2013-posa.html). If you're a Safari online book club member you should check out the [Design Patterns in Java](http://www.dre.vanderbilt.edu/~schmidt/LiveLessons/) video training series that covers the "Gang-of-Four" design patterns.  You may also want to try implementing the assignments given in my [CS 282](http://www.dre.vanderbilt.edu/~schmidt/cs282/index.html#assignments "Link: http://www.dre.vanderbilt.edu/~schmidt/cs282/index.html#assignments") and [CS 251](http://www.dre.vanderbilt.edu/~schmidt/cs251/index.html#assignments) classes at Vanderbilt.
 
 23.  <a name="23"></a>**Which versions of software are required for these MOOCs**
 
