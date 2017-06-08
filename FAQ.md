@@ -225,152 +225,151 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
 24.  <a name="24"></a>**Can learners use programming language [X] for the course?**
 
-    The programming assignments in the Android portion of this course are designed for the Java programming language. Although you're welcome to use other languages on Android for your personal edification, if you stray from Java you'll have more work to do to map what we're covering in the videos and projects to the languages you want to use. You may also find it hard to get feedback on your work via the Coursera [peer-grading system](https://learner.coursera.help/hc/en-us/articles/201212339-Peer-Graded-Assignments).
+     The programming assignments in the Android portion of this course are designed for the Java programming language. Although you're welcome to use other languages on Android for your personal edification, if you stray from Java you'll have more work to do to map what we're covering in the videos and projects to the languages you want to use. You may also find it hard to get feedback on your work via the Coursera [peer-grading system](https://learner.coursera.help/hc/en-us/articles/201212339-Peer-Graded-Assignments).
 
 25.  <a name="25"></a>**Where are the slides and source code presented in the videos and the code skeletons provided for the programming assignments?**
 
-    PDF versions of the slides are available for download along with the videos. The PDFs are available below the videos. The PDF versions of the slides have clickable links to make it easy to navigate to the supplemental material referenced in the slides.  The source code examples referenced in the slides can be obtained by clicking on the corresponding links.  Likewise, the code skeletons for the programming assignments are available at the links describing the assignments.
+     PDF versions of the slides are available for download along with the videos. The PDFs are available below the videos. The PDF versions of the slides have clickable links to make it easy to navigate to the supplemental material referenced in the slides.  The source code examples referenced in the slides can be obtained by clicking on the corresponding links.  Likewise, the code skeletons for the programming assignments are available at the links describing the assignments.
 
-    We've created GitLab repositories containing example code for some of the MOOCs in the Specialization (though not the first MOOC). Each repository can be accessed via links provided in the lecture slides. You can either install/use Git to access each folder in the repository or you can download it in a single zip file. We recommend you learn to use Git rather than downloading the zip file.
+     We've created GitLab repositories containing example code for some of the MOOCs in the Specialization (though not the first MOOC). Each repository can be accessed via links provided in the lecture slides. You can either install/use Git to access each folder in the repository or you can download it in a single zip file. We recommend you learn to use Git rather than downloading the zip file.
 
-    You can browse the latest/greatest Android source code online [here](https://android.googlesource.com "Link: https://android.googlesource.com") or download it [here](http://source.android.com "Link: http://source.android.com"). Likewise, you can browse the latest/greatest Java source code online [here](http://hg.openjdk.java.net/jdk8/jdk8/jdk/file/687fd7c7986d/src) or download it [here](http://www.mkyong.com/java/where-to-download-jdk-source-code/). For example, if you want to find implementations of the ArrayList class (both Java) simply google "ArrayList site:android.googlesource.com" in your browser and you'll get a list of relevant links containing the implementations.
+     You can browse the latest/greatest Android source code online [here](https://android.googlesource.com "Link: https://android.googlesource.com") or download it [here](http://source.android.com "Link: http://source.android.com"). Likewise, you can browse the latest/greatest Java source code online [here](http://hg.openjdk.java.net/jdk8/jdk8/jdk/file/687fd7c7986d/src) or download it [here](http://www.mkyong.com/java/where-to-download-jdk-source-code/). For example, if you want to find implementations of the ArrayList class (both Java) simply google "ArrayList site:android.googlesource.com" in your browser and you'll get a list of relevant links containing the implementations.
 
 26.  <a name="26"></a>**Is it necessary to watch the lecture videos prior to doing the programming assignments?**
 
-    Yes, because the lecture videos provide many relevant hints and tips for completing the programming assignments correctly.  Moreover, the teach staff will ignore any questions that could be answered by watching the lecture videos, so make sure to watch them prior to starting the assignments.
+     Yes, because the lecture videos provide many relevant hints and tips for completing the programming assignments correctly.  Moreover, the teach staff will ignore any questions that could be answered by watching the lecture videos, so make sure to watch them prior to starting the assignments.
 
 27.  <a name="27"></a>**Will the source code for the programming assignment solutions be made available?**
 
-    The source code will *not* be made available, but we'll go over the solutions in Virtual Office Hours.
+     The source code will *not* be made available, but we'll go over the solutions in Virtual Office Hours.
 
 28.  <a name="28"></a>**Can 3rd-party concurrency libraries or frameworks be used for the programming assignments?**
 
-    No 3rd-party concurrency libraries or frameworks can be used for the programming assignments since that would require the peer reviewers to (1) install these libraries/frameworks and (2) understand these libraries/frameworks.
+     No 3rd-party concurrency libraries or frameworks can be used for the programming assignments since that would require the peer reviewers to (1) install these libraries/frameworks and (2) understand these libraries/frameworks.
 
 29.  <a name="29"></a>**How can learners get help if their solutions to the programming assignments aren't working?**
 
-    Although the teaching staff doesn't have the resources to help individual learners debug their programs, if you run into problems feel free to post your buggy code to the appropriate assignment discussion forum so that other learners can provide you tips on fixing your bugs. Please don't post working solutions to the discussion forum, however, since that violates the Coursera Code of Conduct.
+     Although the teaching staff doesn't have the resources to help individual learners debug their programs, if you run into problems feel free to post your buggy code to the appropriate assignment discussion forum so that other learners can provide you tips on fixing your bugs. Please don't post working solutions to the discussion forum, however, since that violates the Coursera Code of Conduct.
 
 30.  <a name="30"></a>**How long will the course material be available online after the MOOC ends?**
 
-    We keep the videos, presentations, discussion forum postings and responses, etc. available as long as Coursera allows, so the existing material should be available unless they remove it for some reason beyond our control. The programming assignments, however, are only available during the period in which the MOOC is active.  When we migrate to the new on-demand system the programming assignments will also be available as long as Coursera allows.
+     We keep the videos, presentations, discussion forum postings and responses, etc. available as long as Coursera allows, so the existing material should be available unless they remove it for some reason beyond our control. The programming assignments, however, are only available during the period in which the MOOC is active.  When we migrate to the new on-demand system the programming assignments will also be available as long as Coursera allows.
 
 31.  <a name="31"></a>**Where is the source code that corresponds to the pathnames embedded in the slides shown in the videos?**
 
-    All the Android source code referenced by the pathnames in the slides shown in the videos is available for browsing online [here](https://android.googlesource.com "Link: https://android.googlesource.com") or for downloading [here](http://source.android.com "Link: http://source.android.com"). Likewise, you can browse the latest/greatest Java source code online [here](http://hg.openjdk.java.net/jdk8/jdk8/jdk/file/687fd7c7986d/src) or download it [here](http://www.mkyong.com/java/where-to-download-jdk-source-code/). For example, if you want to find implementations of the Thread class (both Java and C++ versions) simply google "Thread site:android.googlesource.com" in your browser and you'll get a list of relevant links containing the implementations.
+     All the Android source code referenced by the pathnames in the slides shown in the videos is available for browsing online [here](https://android.googlesource.com "Link: https://android.googlesource.com") or for downloading [here](http://source.android.com "Link: http://source.android.com"). Likewise, you can browse the latest/greatest Java source code online [here](http://hg.openjdk.java.net/jdk8/jdk8/jdk/file/687fd7c7986d/src) or download it [here](http://www.mkyong.com/java/where-to-download-jdk-source-code/). For example, if you want to find implementations of the Thread class (both Java and C++ versions) simply google "Thread site:android.googlesource.com" in your browser and you'll get a list of relevant links containing the implementations.
 
      If you download this source code to your computer the pathnames will be relative to the top-level source directory and typically start with the bionic, dalvik, frameworks, libcore, or packages pathname prefixes. The source code shown for more examples is based on Android 5.x, which is the so-called "Lollipop" release. The code we examine, however, should be largely the same in other versions of Android, as well.
 
 32.  <a name="32"></a>**Will there be much flexibility in the schedule of deadlines for programming assignments in these MOOCs?**
 
-   There is no flexibility in scheduling the deadlines in these MOOCs. However, there is no late penalty for submitting after an assignment's due date - you just need to pass before the session ends. Keep in mind that some Peer Review assignments may have a deadline restricting submission after 7 days past the due date. If you are not able to complete the course in this session a new session should start every few weeks. Your progress from this session will carry over to any future sessions, as discussed in [FAQ item #64](#64).
+     There is no flexibility in scheduling the deadlines in these MOOCs. However, there is no late penalty for submitting after an assignment's due date - you just need to pass before the session ends. Keep in mind that some Peer Review assignments may have a deadline restricting submission after 7 days past the due date. If you are not able to complete the course in this session a new session should start every few weeks. Your progress from this session will carry over to any future sessions, as discussed in [FAQ item #64](#64).
 
 33.  <a name="33"></a>**How closely aligned will the programming assignments be between MOOCs in the MoCCA Specialization?**
 
-    The instructors for all the MOOCs are working together to ensure the projects are properly aligned, though it won't be necessary to have completed the previous project(s) in a given MOOC. Moreover, the other programming assignments in their MOOCs will reflect the focus of their respective MOOCs since (1) the topics are largely different in each MOOC and (2) there's no requirement that learners must take the MOOCs in a particular sequence, so inter-MOOC dependencies will be minimized.
+     The instructors for all the MOOCs are working together to ensure the projects are properly aligned, though it won't be necessary to have completed the previous project(s) in a given MOOC. Moreover, the other programming assignments in their MOOCs will reflect the focus of their respective MOOCs since (1) the topics are largely different in each MOOC and (2) there's no requirement that learners must take the MOOCs in a particular sequence, so inter-MOOC dependencies will be minimized.
 
 34.  <a name="34"></a>**How will the programming assignments be obtained, submitted, and assessed?**
 
-    Programming assignments will be released via instructions on the MOOC websites. As long as you're using Git correctly you should have no problems merging these changes into your local copies. 
+     Programming assignments will be released via instructions on the MOOC websites. As long as you're using Git correctly you should have no problems merging these changes into your local copies. 
 
      Every peer-assessed programming assignment will be managed by the Coursera Peer Assessment mechanism to do the actual submissions and evaluations.  The criteria for peer assessment will be specified in each assignment.  
 
 35.  <a name="35"></a>**Will the links in the MOOC lecture videos be made clickable and/or consolidated into a single convenient location?**
 
-    Learners in these MOOCs are crowd-sourcing the links from all the lecture slides and adding them to this [wiki](), so please contribute to this effort. All the lecture slides will be available in PDF form after the videos have been uploaded to the Coursera MOOC websites each week, so you can also access the links that way. Note that the "Introduction" videos have no associated PDF files.
+     Learners in these MOOCs are crowd-sourcing the links from all the lecture slides and adding them to this [wiki](), so please contribute to this effort. All the lecture slides will be available in PDF form after the videos have been uploaded to the Coursera MOOC websites each week, so you can also access the links that way. Note that the "Introduction" videos have no associated PDF files.
 
 36.  <a name="36"></a>**Can learners do extra assignments to improve their grade?**
 
-    No, the assignments are peer graded and thus require a non-trivial amount of work from the teaching staff and other learners in the class. As a result, there will be no extra assignments.  If you are unable to complete all the assignments please feel free to retake the MOOC the next time it is offered.
+     No, the assignments are peer graded and thus require a non-trivial amount of work from the teaching staff and other learners in the class. As a result, there will be no extra assignments.  If you are unable to complete all the assignments please feel free to retake the MOOC the next time it is offered.
 
 37.  <a name="37"></a>**How can learners keep informed about important due dates for assignments?**
 
-    Once a MOOC has begun, there is a calendar of events listing the due dates, etc. Likewise, reminders will be posted periodically to the Announcements page (and thus disseminated via email to all enrolled learners). Ultimately, however, learners are responsible for keeping track of the deadlines and procedures related to properly submitting the MOOC assignments. Given the large number of learners enrolled in the MOOC, there will be_no_ support for individual extensions or special handling of late or improperly submitted solutions to the assignments.
+     Once a MOOC session has begun, there is a calendar of events listing the due dates, etc. Likewise, reminders will be posted periodically to the Announcements page (and thus disseminated via email to all enrolled learners). Ultimately, however, learners are responsible for keeping track of the deadlines and procedures related to properly submitting the MOOC assignments. Given the large number of learners enrolled in the MOOC, there will be_no_ support for individual extensions or special handling of late or improperly submitted solutions to the assignments.
 
 38.  <a name="38"></a>**How many hours per week will be required for these MOOCs?**
 
-    We estimate that a typical learner will spend an average of 4-6 hours per week on these MOOCs. However, there's no 100% accurate way to estimate how long any given learner will require to watch the videos and complete the quizzes and assignments each week since each person has different background, aptitude, motivation, learning style, etc. Be prepared to put in a significant amount of time if you want to get the most out of these MOOCs.
+     We estimate that a typical learner will spend an average of 8-10 hours per week on these MOOCs. However, there's no 100% accurate way to estimate how long any given learner will require to watch the videos and complete the quizzes and assignments each week since each person has different background, aptitude, motivation, learning style, etc. Be prepared to put in a significant amount of time if you want to get the most out of these MOOCs.
 
 39.  <a name="39"></a>**What are some consequences of the "massiveness" of a MOOC?**
 
-    The massive number of learners in these MOOCs impacts some aspects of the course that differentiate it from a traditional face-to-face courses, such as the courses the instructors teach at Vanderbilt University. In particular:
+     The massive number of learners in these MOOCs impacts some aspects of the course that differentiate it from a traditional face-to-face courses, such as the courses the instructors teach at Vanderbilt University. In particular:
 
-    *   The MOOC teaching staff will not provide individual feedback on learner assignments, so please don't send us email directly. We will, however, present our solutions to the assignments in the weekly "Virtual Office Hours" described in [FAQ item #13](#13). See [FAQ item #65](#65) for suggestions on what to do if you run into problems.
+     *   The MOOC teaching staff will not provide individual feedback on learner assignments, so please don't send us email directly. We will, however, present our solutions to the assignments in the weekly "Virtual Office Hours" described in [FAQ item #13](#13). See [FAQ item #65](#65) for suggestions on what to do if you run into problems.
 
-    *   Some things will inevitably go awry, e.g., peer graders will undoubtedly not follow the rubric correctly, unit tests will need to change, learners will forget to add their source code when they submit their solutions, important deadlines will be missed due to unforeseen circumstances, assignments will be modified after they are released, etc.
+     *   Some things will inevitably go awry, e.g., peer graders will undoubtedly not follow the rubric correctly, unit tests will need to change, learners will forget to add their source code when they submit their solutions, important deadlines will be missed due to unforeseen circumstances, assignments will be modified after they are released, etc.
 
-    *   The lecture form and/or content will not be tailored to the individual needs of each learner.
+     *   The lecture form and/or content will not be tailored to the individual needs of each learner.
 
-    Due to the massive number of learners--coupled with the very limited teaching staff--it's unfortunately sometimes the case that the instructors won't be able to "make it right" in a manner that makes everyone happy. In these situations, our goal is to maximize the opportunity for as many learners as possible to gain access to a world-class education. Other considerations (such as consistency, fairness, and accountability) are also relevant, but our first priority is to help empower learners with an education that will improve their lives.
+     Due to the massive number of learners--coupled with the very limited teaching staff--it's unfortunately sometimes the case that the instructors won't be able to "make it right" in a manner that makes everyone happy. In these situations, our goal is to maximize the opportunity for as many learners as possible to gain access to a world-class education. Other considerations (such as consistency, fairness, and accountability) are also relevant, but our first priority is to help empower learners with an education that will improve their lives.
 
 40.  <a name="40"></a>**How much of the Android software stack is covered by this Specialization?**
 
-    The MOOCs that comprise this Specialization cover a wide range of Java and Android programming topics. However, this Specialization does not cover the [full stack](https://www.facebook.com/note.php?note_id=461505383919) of Android and Cloud Computing software. For this additional coverage we recommend you take the [Mobile Cloud Computing with Android (MoCCA)](https://www.coursera.org/specializations/mobile-cloud-computing) Specialization.
+     The MOOCs that comprise this Specialization cover a wide range of Java and Android programming topics. However, this Specialization does not cover the [full stack](https://www.facebook.com/note.php?note_id=461505383919) of Android and Cloud Computing software. For this additional coverage we recommend you take the [Mobile Cloud Computing with Android (MoCCA)](https://www.coursera.org/specializations/mobile-cloud-computing) Specialization.
 
 41.  <a name="41"></a>**Can learners use public source code repositories to store their solutions to the programming assignments?**
 
-    <p>Please do not use public source code repositories (e.g., a freely available <A HREF="http://www.github.com">GitHub</a> accounts, which are public) to store your solutions to the programming assignments. Likewise, do not post your solutions as a pull request to our Github accounts.  Publically available repositories encourage learners to copy each others work, which is a violation fo the Coursera code of conduct that does not allow learners to share work unless explicitly instructed by course policies.  <A HREF="http://www.gitlab.com">GitLab</a> provides freely available private accounts, so you might want to check them out. </p>
+     Please do not use public source code repositories (e.g., a freely available <A HREF="http://www.github.com">GitHub</a> accounts, which are public) to store your solutions to the programming assignments. Likewise, do not post your solutions as a pull request to our Github accounts.  Publically available repositories encourage learners to copy each others work, which is a violation fo the Coursera code of conduct that does not allow learners to share work unless explicitly instructed by course policies.  <A HREF="http://www.gitlab.com">GitLab</a> provides freely available private accounts, so you might want to check them out. 
 
 42.  <a name="42"></a>**Who will define the projects implemented in the Capstone Projects Course?**
 
-    Learners can choose one project (from a menu of several projects) that the instructors will define. The reasons for this approach are to (1) enhance the consistency of the projects with respect to their difficulty, (2) ensure a critical mass of learners for each project who can serve as peer assessors, and (3) avoid complex legal issues associated with intellectual property. Each project will involve elements of each MOOC in the Specialization, Each learner will own the copyright on his/her solution (which must be completed individually, rather than as part of a team). However, all learner solutions must be available in open-source format to enable peer assessment.
+     Learners can choose one project (from a menu of several projects) that the instructors will define. The reasons for this approach are to (1) enhance the consistency of the projects with respect to their difficulty, (2) ensure a critical mass of learners for each project who can serve as peer assessors, and (3) avoid complex legal issues associated with intellectual property. Each project will involve elements of each MOOC in the Specialization, Each learner will own the copyright on his/her solution (which must be completed individually, rather than as part of a team). However, all learner solutions must be available in open-source format to enable peer assessment.
 
 43.  <a name="43"></a>**Which videos have in-video quizzes?**
 
-     All "non-introductory" videos have in-video quizzes, which pop up periodically (typically prior to the "Summary" segments) and ask learners questions about what they've been watching. All of Section 0 and the intros to each Section are considered "introductory" videos. In-quiz videos only appear if you stream the videos from the Coursera server, but don't appear if you download the videos to your local computer first.
+     Each module contains a quiz at the end of the module, rather than having in-video quizzes.
 
 44.  <a name="44"></a>**How much of a focus on patterns and frameworks will there be in this MOOC?**
 
-    Patterns and framework provide the foundation for much of the material in this course. There is a short introduction to patterns and frameworks in these MOOCs and the [Mobile Cloud Computing with Android (MoCCA)](https://www.coursera.org/specializations/mobile-cloud-computing) Specialization focuses on patterns and frameworks applied in Java and Android. Many other videos and other resources related to patterns and frameworks are also available [here](http://www.dre.vanderbilt.edu/~schmidt/DigitalLearning/).
+     Patterns and framework provide the foundation for much of the material in this course. There is a short introduction to patterns and frameworks in these MOOCs and the [Mobile Cloud Computing with Android (MoCCA)](https://www.coursera.org/specializations/mobile-cloud-computing) Specialization focuses on patterns and frameworks applied in Java and Android. Many other videos and other resources related to patterns and frameworks are also available [here](http://www.dre.vanderbilt.edu/~schmidt/DigitalLearning/).
 
 45.  <a name="45"></a>**What resources can be used for the weekly quizzes?**
 
-    You are welcome to use videos or presentation material when answering the weekly quiz questions.
+     You are welcome to use videos or presentation material when answering the weekly quiz questions.
 
 46.  <a name="46"></a>**Are there other programs learners can write to get experience with more advanced Java and Android mechanisms if they find the programming assignments too easy?**
 
-    If you get bored with these programming assignments and want to try writing more interesting programs you might ry:
+     If you get bored with these programming assignments and want to try writing more interesting programs you might ry:
 
-    *   Writing the solutions without using any of the provided skeletons
-    *   Taking the [Mobile Cloud Computing with Android (MoCCA)](https://www.coursera.org/specializations/mobile-cloud-computing) Specialization
-    *   Implementing the assignments given in the [CS 282](http://www.dre.vanderbilt.edu/~schmidt/cs282/index.html#assignments "Link: http://www.dre.vanderbilt.edu/~schmidt/cs282/index.html#assignments") and [CS 251](http://www.dre.vanderbilt.edu/~schmidt/cs251/index.html#assignments) classes at Vanderbilt.
+     *   Writing the solutions without using any of the provided skeletons
+     *   Implementing the assignments given in the [CS 282](http://www.dre.vanderbilt.edu/~schmidt/cs282/index.html#assignments "Link: http://www.dre.vanderbilt.edu/~schmidt/cs282/index.html#assignments") and [CS 251](http://www.dre.vanderbilt.edu/~schmidt/cs251/index.html#assignments) classes at Vanderbilt.
 
 47.  <a name="47"></a>**Where is more information available on Android internals?**
 
-    It's worthwhile watching videos on Android's [anatomy and physiology](https://sites.google.com/site/io/anatomy--physiology-of-an-android) and [Dalvik Virtual Machine](https://sites.google.com/site/io/dalvik-vm-internals "Link:
+     It's worthwhile watching videos on Android's [anatomy and physiology](https://sites.google.com/site/io/anatomy--physiology-of-an-android) and [Dalvik Virtual Machine](https://sites.google.com/site/io/dalvik-vm-internals "Link:
             https://sites.google.com/site/io/dalvik-vm-internals"). Although these are from 2008 they provide a good overview of how Android works internally.
 
 48.  <a name="48"></a>**What can be done if the audio is out of sync with the video stream when viewed from the course website on Coursera?**
 
-    You might try playing the videos at a lower resolution if your browser supports this or downloading the to your computer and watching them locally. 
+     You might try playing the videos at a lower resolution if your browser supports this or downloading the to your computer and watching them locally. 
 
 49.  <a name="49"></a>**What is the best way to handle null references in Java?**
 
-    There's a good summary of error handling techniques for Java null references [here](http://stackoverflow.com/questions/5991745/java-null-reference-best-practice). To avoid cluttering the solutions and distracting from the focus on concurrency and communication, the code examples in these MOOCs don't always check for null as thoroughly as production Android code should. In practice, however, we recommend that you apply consistent handling for null Java references in your code.
+     There's a good summary of error handling techniques for Java null references [here](http://stackoverflow.com/questions/5991745/java-null-reference-best-practice). To avoid cluttering the solutions and distracting from the focus on concurrency and communication, the code examples in these MOOCs don't always check for null as thoroughly as production Android code should. In practice, however, we recommend that you apply consistent handling for null Java references in your code.
 
 50.  <a name="50"></a>**What are rules for choosing the appropriate Android Context?**
 
-    See the discussions [here](http://possiblemobile.com/2013/06/context/) for an overview of which Contexts to choose for different situations.
+     See the discussions [here](http://possiblemobile.com/2013/06/context/) for an overview of which Contexts to choose for different situations.
 
 51.  <a name="51"></a>**How can we convince our colleagues and management of the value of patterns and frameworks in practice?**
 
-    As with most issues associated with IT, there's no single "silver bullet" that will convince managers and executives of the "return on investment" (ROI) value of software techniques, tools, and methods (TTMs). Instead, what's required is a long-term commitment (at both the individual and organizational levels) to invest in TTMs that provide tangible payoffs wrt things that matter to managers/executives and (arguably more importantly) to customers/sponsors). The pattern-oriented and framework-oriented TTMs presented through this MOOC are a step in the right direction -- after all, these TTMs underlie much of Android and Java, which would not be as powerful and pervasive without these TTMs. Ultimately, each individual and organization needs to devise a strategy for demonstrating the tangible benefits of patterns and frameworks to the powers-that-be in terms of ROI that they value, such as reducing software defect rates, enhancing productivity across the lifecycle (rather than just "hacking it up and shipping it out"), and increasing the resilience (e.g., to failures and cyber-attacks).
+     As with most issues associated with IT, there's no single "silver bullet" that will convince managers and executives of the "return on investment" (ROI) value of software techniques, tools, and methods (TTMs). Instead, what's required is a long-term commitment (at both the individual and organizational levels) to invest in TTMs that provide tangible payoffs wrt things that matter to managers/executives and (arguably more importantly) to customers/sponsors). The pattern-oriented and framework-oriented TTMs presented through this MOOC are a step in the right direction -- after all, these TTMs underlie much of Android and Java, which would not be as powerful and pervasive without these TTMs. Ultimately, each individual and organization needs to devise a strategy for demonstrating the tangible benefits of patterns and frameworks to the powers-that-be in terms of ROI that they value, such as reducing software defect rates, enhancing productivity across the lifecycle (rather than just "hacking it up and shipping it out"), and increasing the resilience (e.g., to failures and cyber-attacks).
 
 52.  <a name="52"></a>**Is there a way to get the Android Virtual Device (AVD) emulator to run faster?**
 
-    If you run on an Intel-based development machine we recommend you install the Intel [Hardware Accelerated Execution Manager (HAXM)](https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager), which greatly speeds up the performance of the AVD emulator. In order for HAXM to work you'll need an Intel processor with support for Intel VT-x, Intel EM64T (Intel 64), and Execute Disable (XD) Bit functionality, as well as least 1 GB of available RAM.
+     If you run on an Intel-based development machine we recommend you install the Intel [Hardware Accelerated Execution Manager (HAXM)](https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager), which greatly speeds up the performance of the AVD emulator. In order for HAXM to work you'll need an Intel processor with support for Intel VT-x, Intel EM64T (Intel 64), and Execute Disable (XD) Bit functionality, as well as least 1 GB of available RAM.
 
 53.  <a name="53"></a>**How long does it take for the post-processed videos, subtitles, and downloadable MP4 videos to appear for live Virtual Office Hours?**
 
-    One of the innovative aspects of these MOOCs is that the Virtual Office Hours are presented live, which helps keep the material "fresh" and the discussions interactive. Post-processed videos of the live lectures are typically available in the "Video Lectures" page of the MOOC around 6-8 hours after the lectures complete.  However, there's a delay of up to several days while the material is encoded for downloading and subtitled, all of which is handled by Coursera rather than the MOOC teaching staff, who have no control over this process, so you'll need to be patient. The Supplemental Lectures are already subtitled, however, so if you'd like to read transcripts of earlier presentations on many of these topics feel free to watch those videos while the encoding and subtitling of the live lectures is occurring.
+     One of the innovative aspects of these MOOCs is that the Virtual Office Hours are presented live, which helps keep the material "fresh" and the discussions interactive. Post-processed videos of the live lectures are typically available in the "Video Lectures" page of the MOOC around 6-8 hours after the lectures complete.  However, there's a delay of up to several days while the material is encoded for downloading and subtitled, all of which is handled by Coursera rather than the MOOC teaching staff, who have no control over this process, so you'll need to be patient. The Supplemental Lectures are already subtitled, however, so if you'd like to read transcripts of earlier presentations on many of these topics feel free to watch those videos while the encoding and subtitling of the live lectures is occurring.
 
 54.  <a name="54"></a>**What is a "hook method"?**
 
-    A hook method is a specific point in a framework-based program where developers can customize generic framework components with callbacks that the framework invokes to run application-specific logic. Hook methods in Java-based frameworks (such as Android) are typically defined by extending a super class or implementing an interface & overriding a virtual (possibly abstract) method. The run() method in a Java Thread/Runnable is a good example of a hook method that is discussed in the Week 1 lectures.
+     A hook method is a specific point in a framework-based program where developers can customize generic framework components with callbacks that the framework invokes to run application-specific logic. Hook methods in Java-based frameworks (such as Android) are typically defined by extending a super class or implementing an interface & overriding a virtual (possibly abstract) method. The run() method in a Java Thread/Runnable is a good example of a hook method that is discussed in the Week 1 lectures.
 
 55.  <a name="55"></a>**What is the meaning of the "Reference:" line in the auto-grader output?**
 
-   The output from the auto-grader always contains a lines that mention "Reference:", as shown below. If your Rubric Score is perfect (e.g., 50.0/50.0) then you can ignore the "Reference:" line. However, if your Rubric Score is *not* perfect (e.g., 0.0/50.0) then the "Reference" line indicates what the problem might be, which can use to address the problem with your solution.
+     The output from the auto-grader always contains a lines that mention "Reference:", as shown below. If your Rubric Score is perfect (e.g., 50.0/50.0) then you can ignore the "Reference:" line. However, if your Rubric Score is *not* perfect (e.g., 0.0/50.0) then the "Reference" line indicates what the problem might be, which can use to address the problem with your solution.
 
         ------------------------------Assignment Evaluation-----------------------------
         
