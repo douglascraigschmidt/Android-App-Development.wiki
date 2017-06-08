@@ -185,19 +185,19 @@
 
 19.  <a name="19"></a>**Can Eclipse be used as the development environment for these MOOCs?**
 
-    You're welcome to use Eclipse as your development environment since the Java code skeletons we provide along with the assignment projects should work with either Eclipse or Android Studio. Moreover, you only need to upload Java source files to the Coursera peer evaluation site, so these Java files should also work fine with either Eclipse and Android Studio during the peer assessment process. Please make sure to use Android 5.1 (API version 22) with Android Studio since there seem to be bugs with the Android Studio emulator for Android 5.0\.
+     You're welcome to use Eclipse as your development environment since the Java code skeletons we provide along with the assignment projects should work with either Eclipse or Android Studio. Moreover, you only need to upload Java source files to the Coursera peer evaluation site, so these Java files should also work fine with either Eclipse and Android Studio during the peer assessment process. Please make sure to use Android 5.1 (API version 22) with Android Studio since there seem to be bugs with the Android Studio emulator for Android 5.0\.
 
 20.  <a name="20"></a>**Is there a required textbook?**
 
-    There is no required textbook, per se. There's lots of information available in the videos, slides, and the URLs mentioned in the slides that will help you learn the material we cover in this class. For deeper mastery of the material, however, please see the list of "Suggested Reading" on the [POSA course webpage](https://www.coursera.org/course/posa) for a list of books that are closely related to the topics of the course.
+     There is no required textbook, per se. There's lots of information available in the videos, slides, and the URLs mentioned in the slides that will help you learn the material we cover in this class. For deeper mastery of the material, however, please see the list of "Suggested Reading" on the [POSA course webpage](https://www.coursera.org/course/posa) for a list of books that are closely related to the topics of the course.
 
 21.  <a name="21"></a>**Where can learners learn about how to configure their Android and Java environment to run the examples and complete the programming assignments?**
 
-    Programming assignments for these MOOCs will use the Android Studio environment. Instructions on how to setup the software development environment is available [here](https://www.coursera.org/learn/java-for-android/home/week/1). If you're using a different development environment (such as Android Studio) or a different build tool (such as [Maven](https://code.google.com/p/maven-android-plugin/)) you'll need to enlist the help of the Community TAs and other learners on the online discussion forum.
+     Programming assignments for these MOOCs will use the Android Studio environment. Instructions on how to setup the software development environment is available [here](https://www.coursera.org/learn/java-for-android/home/week/1). If you're using a different development environment (such as Android Studio) or a different build tool (such as [Maven](https://code.google.com/p/maven-android-plugin/)) you'll need to enlist the help of the Community TAs and other learners on the online discussion forum.
 
 22.  <a name="22"></a>**Where can learners learn more about patterns and frameworks?**
 
-    The best ways to learn more about patterns and frameworks involve:
+     The best ways to learn more about patterns and frameworks involve:
 <ul>
 <li> Reading the patterns and frameworks literature (e.g., the GoF and POSA books)
 <li> Reading lots of pattern- and framework-oriented software (e.g., java.utils.concurrent, Android source code, the examples from these MOOCs, etc.) and mapping the patterns from the literature to the patterns in the software
@@ -209,19 +209,19 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
 23.  <a name="23"></a>**Which versions of software are required for these MOOCs**
 
-    The following software is required for MOOC 1 (Java for Android) in this specialization:
+     The following software is required for MOOC 1 (Java for Android) in this specialization:
 
-    *   Android version 5.x (e.g., API version 22), also known as "Lollipop"
-    *   Java 7
-    *   Android Studio version 2.1.x or later (whichever you prefer)
+     *   Android version 5.x (e.g., API version 22), also known as "Lollipop"
+     *   Java 7
+     *   Android Studio version 2.1.x or later (whichever you prefer)
 
-    Likewise, the following software is required for MOOCs 2, 3, and 4 in this specialization:
+     Likewise, the following software is required for MOOCs 2, 3, and 4 in this specialization:
 
-    *   Android version 7.x (e.g., API version 24), also known as "Nougat"
-    *   Java 8
-    *   Android Studio version 2.1.x or later (whichever you prefer)
+     *   Android version 7.x (e.g., API version 24), also known as "Nougat"
+     *   Java 8
+     *   Android Studio version 2.1.x or later (whichever you prefer)
 
-    You're welcome to use whatever Android version works best for you during development, but make sure that your solution works with the versions listed above so that everyone is using the same version to avoid inconsistencies during the assessments.  In addition, Coursera recommends using the Chrome and Firefox browsers to view the course material. There's also a [mobile app](https://learner.coursera.help/hc/en-us/articles/201522945-Recommended-Browsers-and-Devices) for Coursera MOOC, as well.
+     You're welcome to use whatever Android version works best for you during development, but make sure that your solution works with the versions listed above so that everyone is using the same version to avoid inconsistencies during the assessments.  In addition, Coursera recommends using the Chrome and Firefox browsers to view the course material. There's also a [mobile app](https://learner.coursera.help/hc/en-us/articles/201522945-Recommended-Browsers-and-Devices) for Coursera MOOC, as well.
 
 24.  <a name="24"></a>**Can learners use programming language [X] for the course?**
 
