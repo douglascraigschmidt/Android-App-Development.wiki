@@ -212,7 +212,7 @@
      *   Java 7
      *   Android Studio version 2.1.x or later (whichever you prefer)
 
-     Likewise, the following software is required for MOOCs 2, 3, and 4 in this specialization:
+     Likewise, the following software is required for all the other MOOCs (i.e., 2, 3, 4, and 5) in this specialization:
 
      *   Android version 7.x (e.g., API version 24), also known as "Nougat"
      *   Java 8
