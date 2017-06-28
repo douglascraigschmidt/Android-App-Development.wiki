@@ -473,7 +473,7 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 
 71. <a name="71"></a>**Are there walkthroughs for the MOOC assignment solutions?**
 
-     Unfortunately there are no walkthroughs for MOOC assignment solutions.  Due to the way that Coursera's new MOOC content management platform works the moment an assignment solution is made available the assignment becomes worthless since anyone can simply watch the walkthrough and resubmit their assignment for full credit.  If/when Coursera changes their platform we'll reconsider this, but until then there are now solution walkthroughs.
+     Unfortunately there are no walkthroughs for MOOC assignment solutions.  Due to the way that Coursera's new MOOC content management platform works the moment an assignment solution is made available the assignment becomes worthless since anyone can simply watch the walkthrough and resubmit their assignment for full credit.  If/when Coursera changes their platform we'll reconsider this, but until then there are no solution walkthroughs.
 
 72. <a name="72"></a>**Where can we learn how to install Git and GitLab?**
 
