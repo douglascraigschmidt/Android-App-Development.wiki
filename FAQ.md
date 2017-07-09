@@ -424,7 +424,7 @@
 
 60. <a name="60"></a>**What needs to be done to pass these MOOCs?**
 
-    To pass a MOOC learners must complete every graded quiz, auto-graded assignment, and peer-graded assignment at or above the passing percentage, which is 80% of the total number of points per quiz or assignment.  Please note that most of the peer-graded assignments are *optional* so they are just there to provide you with additional feedback and don't count towards your final grade.
+    To pass a MOOC learners must complete every graded quiz, auto-graded assignment, and peer-graded assignment at or above the passing percentage, which is 80% of the total number of points per quiz or assignment (originally we'd set the passing percentage for quizzes at 70%, but changed this since every learner can attempt quizzes many times).  Moreover, most peer-graded assignments are *optional* so they are just there to provide you with additional feedback and don't count towards your final grade.
 
 61. <a name="61"></a>**Why am I getting weird errors from Android Studio?**
 
