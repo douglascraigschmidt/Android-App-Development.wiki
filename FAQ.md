@@ -72,14 +72,13 @@
 70. [Are Fragments covered in this Specialization?](#70)
 71. [Are there walkthroughs for the MOOC assignment solutions?](#71)
 72. [Where can we learn how to install Git and GitLab?](#72)
-73. [Where can we learn how to use Git and GitLab?](#73)
-74. [How can we fix errors with Android emulator/device?](#74)
-75. [Where are the online resources for the Engineering Android Apps MOOC?](#75)
-76. [Who is eligible to take the Capstone project course?](#76)
-77. [What level of detail should be used for the design documents for the midpoint evaluation?](#77)
-78. [What sort of feedback should we give to learners whose Milestone submissions are very sparse?](#78)
-79. [Is it permissible to reuse the code provided in the previous MOOCs for the Capstone project?](#79)
-80. [Are learners allowed to work in teams or leverage work done by others in their solutions?](#80)
+73. [How can we fix errors with Android emulator/device?](#73)
+74. [Where are the online resources for the Engineering Android Apps MOOC?](#74)
+75. [Who is eligible to take the Capstone project course?](#75)
+76. [What level of detail should be used for the design documents for the midpoint evaluation?](#76)
+77. [What sort of feedback should we give to learners whose Milestone submissions are very sparse?](#77)
+78. [Is it permissible to reuse the code provided in the previous MOOCs for the Capstone project?](#78)
+79. [Are learners allowed to work in teams or leverage work done by others in their solutions?](#79)
 
 ## FAQ
 
@@ -475,15 +474,11 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 
      Unfortunately there are no walkthroughs for MOOC assignment solutions.  Due to the way that Coursera's new MOOC content management platform works the moment an assignment solution is made available the assignment becomes worthless since anyone can simply watch the walkthrough and resubmit their assignment for full credit.  If/when Coursera changes their platform we'll reconsider this, but until then there are no solution walkthroughs.
 
-72. <a name="72"></a>**Where can we learn how to install Git and GitLab?**
+72. <a name="72"></a>**Where can we learn how to install and use Git and GitLab?**
 
-     We have created a supplemental video on [Git Installation and Configuration](https://www.youtube.com/watch?v=2xRq1hGs6iw) that walks you through installing git-bash on Windows and setting up a secure SSH connection between gitlab and your development machine.  Another supplemental video on [Git Usage](https://www.youtube.com/watch?v=0obeWPk4HaI) covers most of the material from the Git module described in [FAQ item 734](#73).
+     Module 2 in [Week 1](https://www.coursera.org/learn/androidapps/home/week/1) of [MOOC 2](https://www.coursera.org/learn/androidapps) contains lessons that walk learners through installing Git and setting up a secure SSH connection between gitlab and your development machine, so please watch that material if you are new to these technologies and tools.  After watching these lessons you should know how to use the Git clone command to obtain the assignment skeleton and example repos for MOOCs 2 thru 4 in this specialization, as well as know how to use the git pull command to receive updates on these repos that may occur (which is rare).  We also encourage you to use Git and GitLab to manage the source code in your own projects, e.g., via the Git add, commit, and push commands.
 
-73. <a name="73"></a>**Where can we learn how to use Git and GitLab?**
-
-     [Week 1](https://www.coursera.org/learn/androidapps/home/week/1) of our first MOOC on [Android App Components](https://www.coursera.org/learn/androidapps/) contains a module that covers how to use Git and GitLab in detail, so please watch that material if you are new to these technologies and tools.
-
-74. <a name="74"></a>**How can we fix errors with Android emulator/device?**
+73. <a name="73"></a>**How can we fix errors with Android emulator/device?**
 
     If you get the following error when trying to install your App onto an emulator/device:
 
@@ -495,27 +490,27 @@ installation or copying process.  To fix this problem, therefore, we recommend y
     then make sure your application's AndroidManifest file declares the target Activity, Service, ContentProvider, etc.
 Also, make sure your Application's "buildToolsVersion" is up to date to the most recent version.
 
-75. <a name="75"></a>**Where are the online resources for the Engineering Android Apps MOOC?**
+74. <a name="74"></a>**Where are the online resources for the Engineering Android Apps MOOC?**
 
     These resources are available [here](https://github.com/juleswhite/coursera-sustainable-apps).
 
-76. <a name="76"></a>**Who is eligible to take the Capstone project course?**
+75. <a name="75"></a>**Who is eligible to take the Capstone project course?**
 
     Like other Coursera Specializations, the Capstone project course is only available to students who receive a Verified Certificate in the Signature Track for the preceding MOOCs in the Android App Development Specialization. 
 
-77. <a name="77"></a>**What level of detail should be used for the design documents for the midpoint evaluation?**
+76. <a name="76"></a>**What level of detail should be used for the design documents for the midpoint evaluation?**
 
     The intent for the design documentation is to provide a relatively high-level overview of the design, with the focus on convincing the reviews that the proposed design will meet the various criteria addressed in rubrics based on the project specifications. The user-facing components could be described using some sort of "wire-frame" diagrams showing the key screens the user will see. The "backend" components on the device could be described via some diagrams outlining the software architecture at a high level, e.g., names of the key classes and interfaces with their responsibilities.  One good way to do this is to automatically generate UML diagrams from Java classes/interfaces that define key methods and relationships between classes/interfaces.  Please note that you are not required to creative "production quality" design documentation, which is beyond the scope of this Capstone. 
 
-78. <a name="78"></a>**What sort of feedback should we give to learners whose Milestone submissions are very sparse?**
+77. <a name="77"></a>**What sort of feedback should we give to learners whose Milestone submissions are very sparse?**
 
     If the Milestone submissions are incomplete, vague, contradictory, etc., then please do the learner a favor and hold them accountable for it. The purpose of these Milestone submissions is to ensure that each learner is in a position to succeed in their final submission of the Capstone project. If they don't demonstrate that they know what they are doing then they need to be aware that they are at risk for not passing the Capstone course. Naturally, providing useful feedback is great, though if the material is very sparse/incomprehensible then it may be hard to provide much useful feedback. 
 
-79. <a name="79"></a>**Is it permissible to reuse the code provided in the previous MOOCs for the Capstone project?**
+78. <a name="78"></a>**Is it permissible to reuse the code provided in the previous MOOCs for the Capstone project?**
 
     It's fine to reuse portions code provided in previous MOOCs in the Android App Development Specialization, including the various examples provided in GitHub repositories associated with the previous MOOCs.  However, learners must provide substantial improvements/enhancements to any reused code so that their solutions represent their work, not simply copying what was provided earlier and claiming it as their Capstone project.
 
-80. <a name="80"></a>**Are learners allowed to work in teams or leverage work done by others in their solutions?**
+79. <a name="79"></a>**Are learners allowed to work in teams or leverage work done by others in their solutions?**
 
     No, learners must work individually on their projects.  Learners are welcome to use portions of their solutions to assignments in earlier MOOCs in the Specialization, example code provided by the instructors and course staff, or preexisting work (e.g., 3rd party libraries) that's licensed for reuse, as long as it's clear where all the code written by others besides each student is taken from. However, it's a violation of the Honor Code to get help from others for code or design artifacts created specifically for the Capstone project, including things like logos, bars, pictures, etc.
 
