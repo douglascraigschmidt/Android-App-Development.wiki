@@ -182,7 +182,7 @@
 
 19.  <a name="19"></a>**Can Eclipse be used as the development environment for these MOOCs?**
 
-     You're welcome to use Eclipse as your development environment since the Java code skeletons we provide along with the assignment projects should work with either Eclipse or Android Studio. Moreover, you only need to upload Java source files to the Coursera peer evaluation site, so these Java files should also work fine with either Eclipse and Android Studio during the peer assessment process. Please make sure to use Android 5.1 (API version 22) with Android Studio since there seem to be bugs with the Android Studio emulator for Android 5.0\.
+     We recommend you use Android Studio since it works much better with recent versions of Android. Please see [FAQ item #23](#23) for more details.
 
 20.  <a name="20"></a>**Is there a required textbook?**
 
@@ -213,11 +213,11 @@
 
      Likewise, the following software is required for all the other MOOCs (i.e., 2, 3, 4, and 5) in this specialization:
 
-     *   Android version 7.x (e.g., API version 24), also known as "Nougat"
+     *   Android version 7.x (e.g., API version 24 or 25), also known as "Nougat"
      *   Java 8
-     *   Android Studio version 2.1.x or later (whichever you prefer)
+     *   Android Studio version 2.4.x or later (Java 8 support is much better starting in Android Studio version 2.4, as discussed [here](https://developer.android.com/studio/write/java8-support.html))
 
-     You're welcome to use whatever Android version works best for you during development, but make sure that your solution works with the versions listed above so that everyone is using the same version to avoid inconsistencies during the assessments.  In addition, Coursera recommends using the Chrome and Firefox browsers to view the course material. There's also a [mobile app](https://learner.coursera.help/hc/en-us/articles/201522945-Recommended-Browsers-and-Devices) for Coursera MOOC, as well.
+     You're welcome to use whatever Android version works best for you during development, but make sure that your solution works with the versions listed above to avoid inconsistencies during the assessments.  In addition, Coursera recommends using the Chrome and Firefox browsers to view the course material. There's also a [mobile app](https://learner.coursera.help/hc/en-us/articles/201522945-Recommended-Browsers-and-Devices) for Coursera MOOC, as well.
 
 24.  <a name="24"></a>**Can learners use programming language [X] for the course?**
 
