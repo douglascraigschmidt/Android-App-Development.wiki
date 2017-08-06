@@ -79,6 +79,8 @@
 77. [What sort of feedback should we give to learners whose Milestone submissions are very sparse?](#77)
 78. [Is it permissible to reuse the code provided in the previous MOOCs for the Capstone project?](#78)
 79. [Are learners allowed to work in teams or leverage work done by others in their solutions?](#79)
+80. [What is a "web service" in the context of the Capstone project specification?](#80)
+
 
 ## FAQ
 
@@ -518,3 +520,6 @@ Also, make sure your Application's "buildToolsVersion" is up to date to the most
 
     No, learners must work individually on their projects.  Learners are welcome to use portions of their solutions to assignments in earlier MOOCs in the Specialization, example code provided by the instructors and course staff, or preexisting work (e.g., 3rd party libraries) that's licensed for reuse, as long as it's clear where all the code written by others besides each student is taken from. However, it's a violation of the Honor Code to get help from others for code or design artifacts created specifically for the Capstone project, including things like logos, bars, pictures, etc.
 
+80. <a name="80"></a>**What is a "web service" in the context of the Capstone project specification??**
+
+    In the context of the Capstone project, a "web service" is simply whatever service will be used to support interoperable client/server interaction over a network, i.e., whatever service will provide the data that the project app will consume to implement its functionality.  To demonstrate which web service will be used please provide its URL and a brief description of what functionality the service provides.
