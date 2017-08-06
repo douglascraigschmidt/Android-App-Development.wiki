@@ -75,7 +75,7 @@
 73. [How can we fix errors with Android emulator/device?](#73)
 74. [Where are the online resources for the Engineering Android Apps MOOC?](#74)
 75. [Who is eligible to take the Capstone project course?](#75)
-76. [What level of detail should be used for the design documents for the midpoint evaluation?](#76)
+76. [What level of detail and completeness should be used for the design documents and prototypes for each Capstone milestone?](#76)
 77. [What sort of feedback should we give to learners whose Milestone submissions are very sparse?](#77)
 78. [Is it permissible to reuse the code provided in the previous MOOCs for the Capstone project?](#78)
 79. [Are learners allowed to work in teams or leverage work done by others in their solutions?](#79)
@@ -498,11 +498,13 @@ Also, make sure your Application's "buildToolsVersion" is up to date to the most
 
     Like other Coursera Specializations, the Capstone project course is only available to students who receive a Verified Certificate in the Signature Track for the preceding MOOCs in the Android App Development Specialization. 
 
-76. <a name="76"></a>**What level of detail should be used for the design documents for the midpoint evaluation?**
+76. <a name="76"></a>**What level of detail and completeness should be used for the design documents and prototypes for each Capstone milestone?**
 
-    The intent for the design documentation is to provide a relatively high-level overview of the design, with the focus on convincing the reviews that the proposed design will meet the various criteria addressed in rubrics based on the project specifications. The user-facing components could be described using some sort of "wire-frame" diagrams showing the key screens the user will see. The "backend" components on the device could be described via some diagrams outlining the software architecture at a high level, e.g., names of the key classes and interfaces with their responsibilities.  One good way to do this is to automatically generate UML diagrams from Java classes/interfaces that define key methods and relationships between classes/interfaces.  
+    The purpose of milestones in the Capstone is to ensure that learners are making steady progress towards their final project in a timely manner. The submissions therefore don't need to be 100% complete/polished, but they should demonstrate to reviewers that the learner is on the right track.
 
-    Please note that you are not required to creative "production quality" design documentation, which is beyond the scope of this Capstone. You could use MS PowerPoint/Visio/Word or even photos of diagrams hand-drawn on a whiteboard if you'd like.  If you're interested in using a wire-framing tool check out [Balsamiq](https://balsamiq.com).
+    For example, the intent for the documentation is to provide a relatively high-level overview of the design, with the focus on convincing the reviews that the proposed design will meet the various criteria addressed in rubrics based on the project specifications. The user-facing components could be described using some sort of "wire-frame" diagrams showing the key screens the user will see. The "backend" components on the device could be described via some diagrams outlining the software architecture at a high level, e.g., names of the key classes and interfaces with their responsibilities.  One good way to do this is to automatically generate UML diagrams from Java classes/interfaces that define key methods and relationships between classes/interfaces.  You are not required to creative "production quality" design documentation (which is beyond the scope of this Capstone), so feel free to use MS PowerPoint/Visio/Word or even photos of diagrams hand-drawn on a whiteboard if you'd like.  If you're interested in using a wire-framing tool check out [Balsamiq](https://balsamiq.com).
+
+    Likewise, for the incremental prototype implementations your submissions don't need to be 100% complete.  For example, you can omit error-checking, special case handling, unit/integration tests, etc.  However, your submissions should enable reviewers to give you useful feedback on your progress.  In general, the more complete your submission, the more useful feedback you'll get from reviewers.
 
 77. <a name="77"></a>**What sort of feedback should we give to learners whose Milestone submissions are very sparse?**
 
