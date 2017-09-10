@@ -251,7 +251,7 @@
 
 30.  <a name="30"></a>**How long will the course material be available online after the MOOC ends?**
 
-     We (i.e., the faculty at Vanderbilt) will keep the videos, presentations, discussion forum postings and responses, programming assignments, etc. available as long as Coursera allows.  The existing material should therefore be available unless Coursera removes it for some reason beyond our control. Please contact Coursera's [help center](https://learner.coursera.help/hc/) with specific questions about their access policies.
+     We (i.e., the faculty at Vanderbilt) will keep the videos, presentations, discussion forum postings and responses, programming assignments, etc. freely available as long as Coursera allows (quizzes are the exception to this since they are only available for students who pay).  Existing material accessed in our MOOCs should therefore remain available unless Coursera removes it for some reason beyond our control. Please contact Coursera's [help center](https://learner.coursera.help/hc/) with specific questions about their access policies.
 
 31.  <a name="31"></a>**Where is the source code that corresponds to the pathnames embedded in the slides shown in the videos?**
 
