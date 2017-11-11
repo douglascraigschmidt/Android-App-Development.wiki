@@ -62,7 +62,7 @@
 60. [What needs to be done to pass the MOOCs?](#60)
 61. [Why am I getting weird errors from Android Studio?](#61)
 62. [Can we access the quizzes and programming assignments if we're just auditing the MOOCs?](#62)
-63. [What are optional peer-graded assignments?](#63)
+63. [What are optional peer-graded assignments and should I complete them?](#63)
 64. [What happens if I can't complete all the programming assignments by the stated deadlines?](#64)
 65. [I submitted a long time ago so why have I received only a few "feedback on my submission" notices?](#65)
 66. [What does it mean when the auto-grader reports "Compile Error: Error 37"?](#66)
@@ -436,9 +436,9 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 
      You can't do the auto-graded quizzes if you're only auditing, but you should be able to download the skeletons and Android Studio project files for the programming assignments and run the JUnit tests locally.  You won't be able to use the auto-graders, however.
 
-63. <a name="63"></a>**What are optional peer-graded assignments?**
+63. <a name="63"></a>**What are optional peer-graded assignments and should I complete them?**
 
-     There are some peer-graded assignments that are intended to provide learners with additional feedback on software design and programming issues (such as programming style and aesthetics) that aren't easily done via the auto-graders.  Most of these peer-graded assignments are optional, so they do not count towards your final grade at all.  However, we encourage you to do these assignments so that you can get practice writing code, as well as get practice reviewing code by your fellow learners.  
+     There are some peer-graded assignments that are intended to provide learners with additional feedback on software design and programming issues (such as programming style and aesthetics) that aren't easily done via the auto-graders.  Most of these peer-graded assignments are optional, so they do not count towards your final grade at all.  However, we encourage you to do these assignments so that you can get practice writing code, as well as get practice reviewing code by your fellow learners and get feedback on your code, as well.  
 
 64. <a name="64"></a>**What happens if I can't complete all the programming assignments by the stated deadlines?**
 
