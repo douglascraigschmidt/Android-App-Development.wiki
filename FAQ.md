@@ -438,7 +438,7 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 
 63. <a name="63"></a>**What are optional peer-graded assignments?**
 
-     There are some peer-graded assignments that are intended to provide learners with additional feedback on software design and programming issues (such as programming style and aesthetics) that aren't easily done via the auto-graders.  Most of these peer-graded assignments are optional, so they do not count towards your final grade at all.   
+     There are some peer-graded assignments that are intended to provide learners with additional feedback on software design and programming issues (such as programming style and aesthetics) that aren't easily done via the auto-graders.  Most of these peer-graded assignments are optional, so they do not count towards your final grade at all.  However, we encourage you to do these assignments so that you can get practice writing code, as well as get practice reviewing code by your fellow learners.  
 
 64. <a name="64"></a>**What happens if I can't complete all the programming assignments by the stated deadlines?**
 
@@ -462,7 +462,7 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 
 68. <a name="68"></a>**Why aren't there graded programming assignments in MOOCs 2 and 3?**
 
-    There are serious bugs in the emulators distributed with the Android 23 and 24 API level that prevent it from being used with Docker containers.  Since the Coursera auto-grading system requires the use of Docker containers we've not been able to get the auto-graders working for the assignments in MOOCs 2 and 3.  There are also limitations with Coursera's peer evaluation system that make it unsuitable for graded peer-reviewed assignments. As a result, all the peer evaluate programming assignments for MOOCs 2 and 3 are optional.  If/when later versions of Android work reliably with Docker containers we'll revisit the use of auto-graded solutions.  Until then, you can use the Espresso-based regression tests to check whether your solutions for the assignments are correct.
+    There are serious bugs in the emulators distributed with the Android 23 and 24 API level that prevent it from being used with Docker containers.  Since the Coursera auto-grading system requires the use of Docker containers we've not been able to get the auto-graders working for the assignments in MOOCs 2 and 3.  There are also limitations with Coursera's peer evaluation system that make it unsuitable for graded peer-reviewed assignments.  In particular, since learners can resubmit as often as they'd like--even after seeing submissions from other learners--the grades are meaningless. As a result, all the peer evaluate programming assignments for MOOCs 2 and 3 are optional (see the [FAQ entry #63](#63) for what "optional" means in this context).  If/when later versions of Android work reliably with Docker containers and/or we devise a better auto-grading system we'll revisit the use of auto-graded solutions.  Until then, you can use the Espresso-based regression tests to check whether your solutions for the assignments are correct.
 
 69. <a name="69"></a>**Where can we learn more about the HaMeR and AsyncTask concurrency frameworks?**
 
