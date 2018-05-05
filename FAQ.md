@@ -27,7 +27,7 @@
 25. [Where are the slides and source code presented in the videos and the code skeletons provided for the programming assignments?](#25)
 26. [Is it necessary to watch the lecture videos prior to doing the programming assignments?](#26)
 27. [Will the source code for the programming assignment solutions be made available?](#27)
-28. [Can 3rd-party concurrency libraries or frameworks be used for the programming assignments?](#28)
+28. [Can 3rd-party concurrency/image/networking libraries or frameworks be used for the programming assignments?](#28)
 29. [How can learners get help if their solutions to the programming assignments aren't working?](#29)
 30. [How long will the course material be available online after the MOOC ends?](#30)
 31. [Where is the source code that corresponds to the pathnames embedded in the slides shown in the videos?](#31)
@@ -241,9 +241,9 @@
 
      The source code will *not* be made available, but we'll go over the solutions in Virtual Office Hours.
 
-28.  <a name="28"></a>**Can 3rd-party concurrency libraries or frameworks be used for the programming assignments?**
+28.  <a name="28"></a>**Can 3rd-party concurrency/image/networking libraries or frameworks be used for the programming assignments?**
 
-     No 3rd-party concurrency libraries or frameworks can be used for the programming assignments since that would require the peer reviewers to (1) install these libraries/frameworks and (2) understand these libraries/frameworks.
+     No 3rd-party concurrency/image/networking libraries or frameworks can be used for the programming assignments since that would require the peer reviewers to (1) install these libraries/frameworks and (2) understand these libraries/frameworks.
 
 29.  <a name="29"></a>**How can learners get help if their solutions to the programming assignments aren't working?**
 
