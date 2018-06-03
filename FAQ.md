@@ -239,7 +239,7 @@
 
 27.  <a name="27"></a>**Will the source code for the programming assignment solutions be made available?**
 
-     The source code will *not* be made available, but we'll go over the solutions in Virtual Office Hours.
+     The source code will *not* be made available since that would defeat our ability to reuse the assignments over time.
 
 28.  <a name="28"></a>**Can 3rd-party concurrency/image/networking libraries or frameworks be used for the programming assignments?**
 
