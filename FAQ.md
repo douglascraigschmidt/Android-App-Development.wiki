@@ -12,7 +12,7 @@
 10. [How many and what types of quizzes and programming assignments will there be in this MOOC?](#10)
 11. [How can learners understand and learn the material in the videos most effectively?](#11)
 12. [When will the final grades and certificates be available after the MOOC ends?](#12)
-13. [What are "Virtual Office Hours"?](#13)
+13. [**Are learners allowed to work in teams or leverage work done by others in their solutions?](#13)
 14. [Will there be a Statement of Accomplishment or a "with distinction" certificate for learners who complete this class?](#14)
 15. [Who is eligible to take the Specialization Capstone project course?](#15)
 16. [Can the software examples shown in this MOOC be used by learners for the programming assignments and/or other projects?](#16)
@@ -52,7 +52,7 @@
 50. [What are rules for choosing the appropriate Android Context?](#50)
 51. [How can we convince our colleagues and management of the value of patterns and frameworks in practice?](#51)
 52. [Is there a way to get the Android Virtual Device (AVD) emulator to run faster?](#52)
-53. [How long does it take for the post-processed videos, subtitles, and downloadable MP4 videos to appear for live Virtual Office Hours?](#53)
+53. [Is it permissible to reuse the code provided in the previous MOOCs for the Capstone project?](#53)
 54. [What is a "hook method"?](#54)
 55. [What is the meaning of the "Reference:" line in the auto-grader output?](#55)
 56. [Where can we learn more about the "Mobile Cloud Computing with Android" Specialization?](#56)
@@ -154,11 +154,9 @@
 
        The final grades and certificates are typically available 2-3 weeks after the MOOC ends.  Coursera is responsible for releasing the certificates, not the MOOC teaching staff.
 
-13.  <a name="13"></a>**What are "Virtual Office Hours"?**
+13.  <a name="13"></a>**Are learners allowed to work in teams or leverage work done by others in their solutions?**
 
-       "Virtual Office Hours" (VOH) provide an opportunity for instructors to interact in real-time with learners once a week to answer questions about material covered in the video lectures, quizzes, and programming assignments. Google Hangout on the Air and YouTube are used as the means to engage with learners in VOH. All VOH sessions will be recorded, captioned, and uploaded to the Coursera website so learners can watch them at their convenience offline if they can't make it to the live VOH events. Likewise, questions post to the VOH discussion forums will be answered during the sessions. 
-
-       See [this paper](http://www.dre.vanderbilt.edu/~schmidt/PDF/POSA-MOOC.pdf) for more information on VOH. There are YouTube playlists containing VOH videos for the [2013](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4IcAmAvXPU794VydFkzKeF)and [2014](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp6CV41KZwZGLHo1gD7nbH-l) POSA MOOCs.  The VOH sessions for POA 2015 and beyond are integrated into the weekly videos.
+    No, learners must work individually on their projects.  Learners are welcome to use portions of their solutions to assignments in earlier MOOCs in the Specialization, example code provided by the instructors and course staff, or preexisting work (e.g., 3rd party libraries) that's licensed for reuse, as long as it's clear where all the code written by others besides each student is taken from. However, it's a violation of the Honor Code to get help from others for code or design artifacts created specifically for the Capstone project, including things like logos, bars, pictures, etc.
 
 14.  <a name="14"></a>**Will there be a Statement of Accomplishment or a "with distinction" certificate for learners who complete this class?**
 
@@ -355,9 +353,9 @@
 
      If you run on an Intel-based development machine we recommend you install the Intel [Hardware Accelerated Execution Manager (HAXM)](https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager), which greatly speeds up the performance of the AVD emulator. In order for HAXM to work you'll need an Intel processor with support for Intel VT-x, Intel EM64T (Intel 64), and Execute Disable (XD) Bit functionality, as well as least 1 GB of available RAM.
 
-53.  <a name="53"></a>**How long does it take for the post-processed videos, subtitles, and downloadable MP4 videos to appear for live Virtual Office Hours?**
+53.  <a name="53"></a>**Is it permissible to reuse the code provided in the previous MOOCs for the Capstone project?**
 
-     One of the innovative aspects of these MOOCs is that the Virtual Office Hours are presented live, which helps keep the material "fresh" and the discussions interactive. Post-processed videos of the live lectures are typically available in the "Video Lectures" page of the MOOC around 6-8 hours after the lectures complete.  However, there's a delay of up to several days while the material is encoded for downloading and subtitled, all of which is handled by Coursera rather than the MOOC teaching staff, who have no control over this process, so you'll need to be patient. The Supplemental Lectures are already subtitled, however, so if you'd like to read transcripts of earlier presentations on many of these topics feel free to watch those videos while the encoding and subtitling of the live lectures is occurring.
+    It's fine to reuse portions code provided in previous MOOCs in the Android App Development Specialization, including the various examples provided in GitHub repositories associated with the previous MOOCs.  However, learners must provide substantial improvements/enhancements to any reused code so that their solutions represent their work, not simply copying what was provided earlier and claiming it as their Capstone project.
 
 54.  <a name="54"></a>**What is a "hook method"?**
 
@@ -510,10 +508,5 @@ Also, make sure your Application's "buildToolsVersion" is up to date to the most
 
     If the Milestone submissions are incomplete, vague, contradictory, etc., then please do the learner a favor and hold them accountable for it. The purpose of these Milestone submissions is to ensure that each learner is in a position to succeed in their final submission of the Capstone project. If they don't demonstrate that they know what they are doing then they need to be aware that they are at risk for not passing the Capstone course. Naturally, providing useful feedback is great, though if the material is very sparse/incomprehensible then it may be hard to provide much useful feedback. 
 
-78. <a name="78"></a>**Is it permissible to reuse the code provided in the previous MOOCs for the Capstone project?**
 
-    It's fine to reuse portions code provided in previous MOOCs in the Android App Development Specialization, including the various examples provided in GitHub repositories associated with the previous MOOCs.  However, learners must provide substantial improvements/enhancements to any reused code so that their solutions represent their work, not simply copying what was provided earlier and claiming it as their Capstone project.
 
-79. <a name="79"></a>**Are learners allowed to work in teams or leverage work done by others in their solutions?**
-
-    No, learners must work individually on their projects.  Learners are welcome to use portions of their solutions to assignments in earlier MOOCs in the Specialization, example code provided by the instructors and course staff, or preexisting work (e.g., 3rd party libraries) that's licensed for reuse, as long as it's clear where all the code written by others besides each student is taken from. However, it's a violation of the Honor Code to get help from others for code or design artifacts created specifically for the Capstone project, including things like logos, bars, pictures, etc.
