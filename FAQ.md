@@ -26,7 +26,7 @@
 24. [Can learners use programming language [X] for the course?](#24)
 25. [Where are the slides and source code presented in the videos and the code skeletons provided for the programming assignments?](#25)
 26. [Is it necessary to watch the lecture videos prior to doing the programming assignments?](#26)
-27. [Will the source code for the programming assignment solutions be made available?](#27)
+27. [Will the source code for the programming assignment solutions be made available or presented?](#27)
 28. [Can 3rd-party concurrency/image/networking libraries or frameworks be used for the programming assignments?](#28)
 29. [How can learners get help if their solutions to the programming assignments aren't working?](#29)
 30. [How long will the course material be available online after the MOOC ends?](#30)
@@ -70,7 +70,7 @@
 68. [Why aren't there graded programming assignments in MOOCs 2 and 3?](#68)
 69. [Where can we learn more about the HaMeR and AsyncTask concurrency frameworks?](#69)
 70. [Are Fragments covered in this Specialization?](#70)
-71. [Are there walkthroughs for the MOOC assignment solutions?](#71)
+71. [What is a "web service" in the context of the Capstone project specification?](#71)
 72. [Where can we learn how to install Git and GitLab?](#72)
 73. [How can we fix errors with Android emulator/device?](#73)
 74. [Where are the online resources for the Engineering Android Apps MOOC?](#74)
@@ -79,8 +79,6 @@
 77. [What sort of feedback should we give to learners whose Milestone submissions are very sparse?](#77)
 78. [Is it permissible to reuse the code provided in the previous MOOCs for the Capstone project?](#78)
 79. [Are learners allowed to work in teams or leverage work done by others in their solutions?](#79)
-80. [What is a "web service" in the context of the Capstone project specification?](#80)
-
 
 ## FAQ
 
@@ -122,7 +120,7 @@
 
 6.  <a name="6"></a>**What is the most effective way to learn material covered in the course and to successfully complete the programming assignments?**
 
-    We recommend watching the videos multiple times, looking for different levels of meaning in the diagrams and the examples. It's particularly important to carefully watch all the videos referenced in the programming assignment descriptions since they provide many relevant tips and insights. Likewise, we recommend reading the material pointed to by links in the slides, as well as material from the (optional) suggested reading. Naturally, participating in the online discussion forum (and ideally, a meetup group if one is available in your area) will help make the course material more engaging and personalized. Additional discussions of the programming assignment goals, requirements, and (ultimately) their solutions will be covered in "Virtual Office Hours" (see the [FAQ entry #13](#13) on this topic).
+    We recommend watching the videos multiple times, looking for different levels of meaning in the diagrams and the examples. It's particularly important to carefully watch all the videos referenced in the programming assignment descriptions since they provide many relevant tips and insights. Likewise, we recommend reading the material pointed to by links in the slides, as well as material from the (optional) suggested reading. Naturally, participating in the online discussion forum (and ideally, a meetup group if one is available in your area) will help make the course material more engaging and personalized. 
 
 7.  <a name="7"></a>**Can learners take this course if they have little/no prior experience programming Android and/or Java?**
 
@@ -237,9 +235,9 @@
 
      Yes, because the lecture videos provide many relevant hints and tips for completing the programming assignments correctly.  Moreover, the teach staff will ignore any questions that could be answered by watching the lecture videos, so make sure to watch them prior to starting the assignments.
 
-27.  <a name="27"></a>**Will the source code for the programming assignment solutions be made available?**
+27.  <a name="27"></a>**Will the source code for the programming assignment solutions be made available or presented?**
 
-     The source code will *not* be made available since that would defeat our ability to reuse the assignments over time.
+     Unfortunately there are no presentations of any source code for the MOOC assignment solutions.  Due to the way that Coursera's new MOOC content management platform works the moment an assignment solution is made available the assignment becomes worthless since anyone can simply watch the walkthrough and resubmit their assignment for full credit.  If/when Coursera changes their platform we'll reconsider this, but until then there are no solution walkthroughs since that would defeat our ability to reuse the assignments over time.
 
 28.  <a name="28"></a>**Can 3rd-party concurrency/image/networking libraries or frameworks be used for the programming assignments?**
 
@@ -293,7 +291,7 @@
 
      The massive number of learners in these MOOCs impacts some aspects of the course that differentiate it from a traditional face-to-face courses, such as the courses the instructors teach at Vanderbilt University. In particular:
 
-     *   The MOOC teaching staff will not provide individual feedback on learner assignments, so please don't send us email directly. We will, however, present our solutions to the assignments in the weekly "Virtual Office Hours" described in [FAQ item #13](#13). See [FAQ item #65](#65) for suggestions on what to do if you run into problems.
+     *   The MOOC teaching staff will not provide individual feedback on learner assignments, so please don't send us email directly. See [FAQ item #65](#65) for suggestions on what to do if you run into problems.
 
      *   Some things will inevitably go awry, e.g., peer graders will undoubtedly not follow the rubric correctly, unit tests will need to change, learners will forget to add their source code when they submit their solutions, important deadlines will be missed due to unforeseen circumstances, assignments will be modified after they are released, etc.
 
@@ -472,9 +470,9 @@ installation or copying process.  To fix this problem, therefore, we recommend y
 
      Fragments are covered in Prof. Adam Porter's MOOCs on [Programming Mobile Applications for Android Handheld Systems: Part 1](https://www.coursera.org/learn/android-programming) and [Programming Mobile Applications for Android Handheld Systems: Part 2](https://www.coursera.org/learn/android-programming-2).
 
-71. <a name="71"></a>**Are there walkthroughs for the MOOC assignment solutions?**
+71. <a name="71"></a>**What is a "web service" in the context of the Capstone project specification??**
 
-     Unfortunately there are no walkthroughs for MOOC assignment solutions.  Due to the way that Coursera's new MOOC content management platform works the moment an assignment solution is made available the assignment becomes worthless since anyone can simply watch the walkthrough and resubmit their assignment for full credit.  If/when Coursera changes their platform we'll reconsider this, but until then there are no solution walkthroughs.
+    In the context of the Capstone project, a "web service" is simply whatever service will be used to support interoperable client/server interaction over a network, i.e., whatever service will provide the data that the project app will consume to implement its functionality.  To demonstrate which web service will be used please provide its URL and a brief description of what functionality the service provides.  Moreover, please make sure that this web service will be freely available to other learners in the MOOC, especially the peer reviewers.  In particular, the web service you use shouldn't require a fee to use.
 
 72. <a name="72"></a>**Where can we learn how to install and use Git and GitLab?**
 
@@ -519,7 +517,3 @@ Also, make sure your Application's "buildToolsVersion" is up to date to the most
 79. <a name="79"></a>**Are learners allowed to work in teams or leverage work done by others in their solutions?**
 
     No, learners must work individually on their projects.  Learners are welcome to use portions of their solutions to assignments in earlier MOOCs in the Specialization, example code provided by the instructors and course staff, or preexisting work (e.g., 3rd party libraries) that's licensed for reuse, as long as it's clear where all the code written by others besides each student is taken from. However, it's a violation of the Honor Code to get help from others for code or design artifacts created specifically for the Capstone project, including things like logos, bars, pictures, etc.
-
-80. <a name="80"></a>**What is a "web service" in the context of the Capstone project specification??**
-
-    In the context of the Capstone project, a "web service" is simply whatever service will be used to support interoperable client/server interaction over a network, i.e., whatever service will provide the data that the project app will consume to implement its functionality.  To demonstrate which web service will be used please provide its URL and a brief description of what functionality the service provides.  Moreover, please make sure that this web service will be freely available to other learners in the MOOC, especially the peer reviewers.  In particular, the web service you use shouldn't require a fee to use.
